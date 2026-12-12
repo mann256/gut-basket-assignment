@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "kb-001",
+      "topic": "storage",
+      "text": "Keep Daily Brew cold brew refrigerated at 2\u20136\u00b0C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+      "source": "original_assignment",
+      "assumption": false
+    },
+    {
+      "id": "kb-002",
+      "topic": "brewing",
+      "text": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12\u201316 hours, then strain.",
+      "source": "original_assignment",
+      "assumption": false
+    },
+    {
+      "id": "kb-003",
+      "topic": "health-safety",
+      "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.",
+      "source": "original_assignment",
+      "assumption": false
+    },
+    {
+      "id": "kb-004",
+      "topic": "orders",
+      "text": "Orders ship in 1\u20132 business days. Delivery takes 3\u20137 business days depending on pin code. For order status, ask for the order number and hand over to the support team.",
+      "source": "original_assignment",
+      "assumption": false
+    },
+    {
+      "id": "kb-005",
+      "topic": "caffeine",
+      "text": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.",
+      "source": "original_assignment",
+      "assumption": false
+    },
+    {
+      "id": "kb-006",
+      "topic": "brewing",
+      "text": "For a simple cold-brew workflow, combine the measured coffee and water in a clean covered container before refrigerating it for the steep. This is a preparation suggestion, not a separate Daily Brew product specification.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-007",
+      "topic": "brewing",
+      "text": "After straining homemade cold brew, serve it as prepared or adjust the strength to taste with water or milk. This serving suggestion does not change the recipe ratio in kb-002.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-008",
+      "topic": "storage",
+      "text": "For packaged Daily Brew products, check the product label for storage directions and date information. The cold-brew and opened-bean limits supplied in kb-001 take precedence for those products.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-009",
+      "topic": "caffeine",
+      "text": "The caffeine figures in kb-005 are approximate serving amounts: about 150 mg per 200 ml cold-brew bottle and about 60 mg per cup of instant coffee. Do not present them as exact measurements for every serving.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-010",
+      "topic": "products",
+      "text": "The provided Daily Brew information describes cold brew and instant coffee. Do not claim unlisted flavors, ingredients, sizes, or product benefits without verified product information.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-011",
+      "topic": "products",
+      "text": "Daily Brew cold brew and Daily Brew instant coffee are the two product types described in the supplied information. Use the product label or verified catalog details for any other product questions.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-012",
+      "topic": "offers",
+      "text": "No current discount, coupon, or promotion is specified in the supplied Daily Brew information. Do not promise an offer; direct the customer to the current official offer details or support for confirmation.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-013",
+      "topic": "offers",
+      "text": "Offer eligibility and terms are not defined in the supplied information. Confirm the displayed offer terms before describing eligibility, combining discounts, or promising a price adjustment.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-014",
+      "topic": "orders",
+      "text": "For a question about a specific order's status, request the order number and hand the question to the support team. Do not claim that an order was changed, refunded, or expedited.",
+      "source": "fictional_assumption",
+      "assumption": true
+    },
+    {
+      "id": "kb-015",
+      "topic": "orders",
+      "text": "The supplied information does not define cancellation, return, or refund terms. Do not promise an outcome; direct those requests to the support team for confirmation.",
+      "source": "fictional_assumption",
+      "assumption": true
+    }
+  ]
+}

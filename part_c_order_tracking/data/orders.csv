@@ -1,0 +1,1001 @@
+order_id,customer_phone,customer_id,customer_name,created_at,status,courier,awb,pincode,items,total,record_source
+DB10231,9876500011,9876500011,Asha R,2026-11-20T10:12:00,shipped,Delhivery,DL883201,560034,Cold Brew 6-pack x1,540,assignment_seed
+DB10232,9876500022,9876500022,Rohit K,2026-11-21T14:40:00,delivered,BlueDart,BD772110,400050,Beans 250g x2,798,assignment_seed
+DB10233,9876500011,9876500011,Asha R,2026-11-25T09:05:00,packed,,,560034,Instant Coffee x3,747,assignment_seed
+DB10234,9876500033,9876500033,Meera S,2026-11-18T18:22:00,returned,Delhivery,DL883355,110017,Cold Brew 6-pack x1,540,assignment_seed
+DB10235,,TEST-CUST-0056,Tara C,2026-11-24T16:55:00,shipped,Delhivery,DE00010235,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10236,,TEST-CUST-0045,Sara J,2026-09-09T09:20:00,shipped,DTDC,DT00010236,560034,Instant Coffee x2,498,synthetic
+DB10237,,TEST-CUST-0043,Arjun V,2026-10-16T15:28:00,delivered,India Post,IN00010237,682030,Beans 250g x2,798,synthetic
+DB10238,,TEST-CUST-0041,Kabir N,2026-09-12T14:30:00,returned,DTDC,DT00010238,700091,Instant Coffee x3,747,synthetic
+DB10239,,TEST-CUST-0070,Reyansh L,2026-11-05T17:55:00,packed,,,600042,Cold Brew 2-pack x3,660,synthetic
+DB10240,,TEST-CUST-0004,Arjun V,2026-11-01T10:00:00,shipped,India Post,IN00010240,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10241,,TEST-CUST-0043,Arjun V,2026-11-02T10:00:00,shipped,BlueDart,BL00010241,682030,Instant Coffee x2,498,synthetic
+DB10242,,TEST-CUST-0024,Aditi W,2026-11-03T10:00:00,shipped,DTDC,DT00010242,400050,Cold Brew 6-pack x1,540,synthetic
+DB10243,,TEST-CUST-0068,Aditi W,2026-11-04T10:00:00,shipped,Delhivery,DE00010243,600042,Brew Starter Kit x2,1798,synthetic
+DB10244,,TEST-CUST-0016,Diya S,2026-11-05T10:00:00,shipped,DTDC,DT00010244,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10245,,TEST-CUST-0070,Reyansh L,2026-11-06T10:00:00,shipped,BlueDart,BL00010245,600042,Instant Coffee x2,498,synthetic
+DB10246,,TEST-CUST-0070,Reyansh L,2026-11-07T10:00:00,shipped,Delhivery,DE00010246,600042,Cold Brew 6-pack x1,540,synthetic
+DB10247,,TEST-CUST-0004,Arjun V,2026-11-08T10:00:00,shipped,India Post,IN00010247,500081,Cold Brew 2-pack x3,660,synthetic
+DB10248,,TEST-CUST-0003,Myra G,2026-10-03T18:27:00,delivered,BlueDart,BL00010248,600042,Instant Coffee x3,747,synthetic
+DB10249,,TEST-CUST-0035,Reyansh L,2026-09-07T13:59:00,returned,BlueDart,BL00010249,500081,Cold Brew 2-pack x3,660,synthetic
+DB10250,,TEST-CUST-0067,Kabir N,2026-10-20T11:44:00,returned,Delhivery,DE00010250,682030,Cold Brew 2-pack x2,440,synthetic
+DB10251,,TEST-CUST-0014,Vivaan B,2026-08-02T10:23:00,delivered,DTDC,DT00010251,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10252,,TEST-CUST-0061,Diya S,2026-09-29T12:21:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10253,,TEST-CUST-0069,Sara J,2026-08-08T16:57:00,shipped,India Post,IN00010253,600042,Brew Starter Kit x3,2697,synthetic
+DB10254,,TEST-CUST-0050,Aarav M,2026-11-29T17:26:00,packed,,,600042,Brew Starter Kit x3,2697,synthetic
+DB10255,,TEST-CUST-0009,Vivaan B,2026-10-31T18:27:00,returned,DTDC,DT00010255,700091,Instant Coffee x2,498,synthetic
+DB10256,,TEST-CUST-0053,Sara J,2026-11-09T17:08:00,shipped,BlueDart,BL00010256,201301,Cold Brew 6-pack x1,540,synthetic
+DB10257,,TEST-CUST-0012,Myra G,2026-08-23T10:34:00,packed,,,560034,Cold Brew 6-pack x1,540,synthetic
+DB10258,,TEST-CUST-0059,Tara C,2026-10-09T15:07:00,shipped,India Post,IN00010258,201301,Cold Brew 2-pack x2,440,synthetic
+DB10259,,TEST-CUST-0007,Myra G,2026-08-04T17:52:00,packed,,,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10260,,TEST-CUST-0079,Aarav M,2026-08-09T12:20:00,packed,,,400050,Instant Coffee x1,249,synthetic
+DB10261,,TEST-CUST-0049,Sara J,2026-08-23T11:42:00,delivered,BlueDart,BL00010261,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10262,,TEST-CUST-0038,Tara C,2026-08-14T11:44:00,shipped,DTDC,DT00010262,411001,Beans 250g x1,399,synthetic
+DB10263,,TEST-CUST-0019,Reyansh L,2026-09-27T11:27:00,delivered,BlueDart,BL00010263,600042,Cold Brew 2-pack x2,440,synthetic
+DB10264,,TEST-CUST-0034,Ishaan D,2026-09-07T10:49:00,delivered,BlueDart,BL00010264,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10265,,TEST-CUST-0049,Sara J,2026-12-09T11:14:00,packed,,,600042,Cold Brew 6-pack x2,1080,synthetic
+DB10266,,TEST-CUST-0018,Kabir N,2026-10-16T16:14:00,delivered,India Post,IN00010266,302017,Cold Brew 6-pack x1,540,synthetic
+DB10267,,TEST-CUST-0043,Arjun V,2026-11-23T14:11:00,delivered,DTDC,DT00010267,682030,Brew Starter Kit x2,1798,synthetic
+DB10268,,TEST-CUST-0047,Vivaan B,2026-09-14T11:32:00,delivered,India Post,IN00010268,700091,Brew Starter Kit x2,1798,synthetic
+DB10269,,TEST-CUST-0076,Anaya P,2026-08-14T09:15:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB10270,,TEST-CUST-0008,Ishaan D,2026-09-30T12:23:00,shipped,Delhivery,DE00010270,201301,Cold Brew 2-pack x2,440,synthetic
+DB10271,,TEST-CUST-0019,Reyansh L,2026-12-06T15:20:00,shipped,Delhivery,DE00010271,600042,Cold Brew 2-pack x1,220,synthetic
+DB10272,,TEST-CUST-0064,Reyansh L,2026-08-17T15:45:00,returned,Delhivery,DE00010272,600042,Brew Starter Kit x2,1798,synthetic
+DB10273,,TEST-CUST-0039,Ishaan D,2026-08-02T09:00:00,packed,,,560034,Cold Brew 2-pack x1,220,synthetic
+DB10274,,TEST-CUST-0017,Tara C,2026-08-06T11:57:00,delivered,India Post,IN00010274,302017,Instant Coffee x1,249,synthetic
+DB10275,,TEST-CUST-0033,Ishaan D,2026-09-01T17:30:00,delivered,DTDC,DT00010275,411001,Brew Starter Kit x3,2697,synthetic
+DB10276,,TEST-CUST-0022,Sara J,2026-11-12T11:09:00,delivered,BlueDart,BL00010276,201301,Instant Coffee x2,498,synthetic
+DB10277,,TEST-CUST-0004,Arjun V,2026-09-05T15:14:00,shipped,India Post,IN00010277,500081,Instant Coffee x2,498,synthetic
+DB10278,,TEST-CUST-0070,Reyansh L,2026-09-09T14:30:00,packed,,,600042,Instant Coffee x1,249,synthetic
+DB10279,,TEST-CUST-0064,Reyansh L,2026-09-07T18:08:00,shipped,India Post,IN00010279,600042,Beans 250g x1,399,synthetic
+DB10280,,TEST-CUST-0042,Ishaan D,2026-09-19T18:42:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB10281,,TEST-CUST-0057,Myra G,2026-09-13T17:30:00,shipped,DTDC,DT00010281,110017,Cold Brew 2-pack x3,660,synthetic
+DB10282,,TEST-CUST-0064,Reyansh L,2026-10-08T17:50:00,shipped,DTDC,DT00010282,600042,Instant Coffee x2,498,synthetic
+DB10283,,TEST-CUST-0059,Tara C,2026-08-06T14:31:00,packed,,,201301,Brew Starter Kit x2,1798,synthetic
+DB10284,,TEST-CUST-0012,Myra G,2026-10-22T18:31:00,packed,,,560034,Brew Starter Kit x2,1798,synthetic
+DB10285,,TEST-CUST-0011,Diya S,2026-12-02T15:43:00,shipped,Delhivery,DE00010285,201301,Instant Coffee x2,498,synthetic
+DB10286,,TEST-CUST-0008,Ishaan D,2026-08-01T09:26:00,delivered,DTDC,DT00010286,201301,Cold Brew 2-pack x1,220,synthetic
+DB10287,,TEST-CUST-0001,Aditi W,2026-10-08T17:17:00,shipped,BlueDart,BL00010287,600042,Brew Starter Kit x3,2697,synthetic
+DB10288,,TEST-CUST-0037,Sara J,2026-12-02T13:15:00,delivered,BlueDart,BL00010288,700091,Brew Starter Kit x1,899,synthetic
+DB10289,,TEST-CUST-0066,Aarav M,2026-10-16T13:52:00,packed,,,302017,Cold Brew 2-pack x2,440,synthetic
+DB10290,,TEST-CUST-0018,Kabir N,2026-11-12T13:22:00,shipped,India Post,IN00010290,302017,Beans 250g x2,798,synthetic
+DB10291,,TEST-CUST-0029,Reyansh L,2026-09-19T16:18:00,delivered,BlueDart,BL00010291,302017,Instant Coffee x3,747,synthetic
+DB10292,,TEST-CUST-0074,Sara J,2026-08-03T16:16:00,shipped,Delhivery,DE00010292,302017,Beans 250g x3,1197,synthetic
+DB10293,,TEST-CUST-0038,Tara C,2026-11-18T17:12:00,delivered,Delhivery,DE00010293,411001,Beans 250g x1,399,synthetic
+DB10294,,TEST-CUST-0052,Vivaan B,2026-12-03T12:30:00,packed,,,201301,Instant Coffee x1,249,synthetic
+DB10295,,TEST-CUST-0042,Ishaan D,2026-09-11T13:31:00,delivered,India Post,IN00010295,500081,Beans 250g x3,1197,synthetic
+DB10296,,TEST-CUST-0036,Kabir N,2026-11-30T17:14:00,delivered,BlueDart,BL00010296,110017,Cold Brew 2-pack x3,660,synthetic
+DB10297,,TEST-CUST-0038,Tara C,2026-08-13T13:02:00,packed,,,411001,Cold Brew 2-pack x2,440,synthetic
+DB10298,,TEST-CUST-0050,Aarav M,2026-08-25T10:49:00,delivered,India Post,IN00010298,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10299,,TEST-CUST-0043,Arjun V,2026-08-27T15:47:00,shipped,India Post,IN00010299,682030,Cold Brew 6-pack x2,1080,synthetic
+DB10300,,TEST-CUST-0056,Tara C,2026-10-30T16:27:00,shipped,DTDC,DT00010300,400050,Cold Brew 6-pack x3,1620,synthetic
+DB10301,,TEST-CUST-0077,Myra G,2026-09-27T13:35:00,packed,,,302017,Cold Brew 2-pack x2,440,synthetic
+DB10302,,TEST-CUST-0017,Tara C,2026-09-16T17:42:00,shipped,DTDC,DT00010302,302017,Beans 250g x2,798,synthetic
+DB10303,,TEST-CUST-0012,Myra G,2026-09-12T13:06:00,delivered,India Post,IN00010303,560034,Brew Starter Kit x1,899,synthetic
+DB10304,,TEST-CUST-0049,Sara J,2026-08-25T17:45:00,delivered,BlueDart,BL00010304,600042,Brew Starter Kit x2,1798,synthetic
+DB10305,,TEST-CUST-0052,Vivaan B,2026-11-08T16:58:00,shipped,Delhivery,DE00010305,201301,Cold Brew 2-pack x1,220,synthetic
+DB10306,,TEST-CUST-0021,Aditi W,2026-08-16T18:20:00,delivered,DTDC,DT00010306,201301,Instant Coffee x1,249,synthetic
+DB10307,,TEST-CUST-0054,Kabir N,2026-10-24T10:03:00,packed,,,400050,Brew Starter Kit x3,2697,synthetic
+DB10308,,TEST-CUST-0052,Vivaan B,2026-11-08T10:09:00,delivered,Delhivery,DE00010308,201301,Brew Starter Kit x1,899,synthetic
+DB10309,,TEST-CUST-0076,Anaya P,2026-08-30T13:45:00,packed,,,500081,Brew Starter Kit x2,1798,synthetic
+DB10310,,TEST-CUST-0001,Aditi W,2026-10-06T14:47:00,delivered,India Post,IN00010310,600042,Instant Coffee x2,498,synthetic
+DB10311,,TEST-CUST-0012,Myra G,2026-10-27T14:40:00,packed,,,560034,Beans 250g x1,399,synthetic
+DB10312,,TEST-CUST-0006,Myra G,2026-10-02T18:08:00,packed,,,500081,Brew Starter Kit x3,2697,synthetic
+DB10313,,TEST-CUST-0070,Reyansh L,2026-09-08T15:54:00,delivered,BlueDart,BL00010313,600042,Brew Starter Kit x1,899,synthetic
+DB10314,,TEST-CUST-0045,Sara J,2026-09-19T11:42:00,shipped,BlueDart,BL00010314,560034,Cold Brew 6-pack x1,540,synthetic
+DB10315,,TEST-CUST-0010,Vivaan B,2026-12-01T09:29:00,packed,,,400050,Brew Starter Kit x2,1798,synthetic
+DB10316,,TEST-CUST-0012,Myra G,2026-10-26T14:36:00,shipped,BlueDart,BL00010316,560034,Instant Coffee x1,249,synthetic
+DB10317,,TEST-CUST-0031,Sara J,2026-10-03T16:31:00,delivered,Delhivery,DE00010317,500081,Brew Starter Kit x3,2697,synthetic
+DB10318,,TEST-CUST-0057,Myra G,2026-11-20T13:53:00,delivered,BlueDart,BL00010318,110017,Cold Brew 6-pack x1,540,synthetic
+DB10319,,TEST-CUST-0044,Sara J,2026-09-04T14:33:00,returned,Delhivery,DE00010319,682030,Instant Coffee x1,249,synthetic
+DB10320,,TEST-CUST-0014,Vivaan B,2026-09-27T16:22:00,packed,,,400050,Cold Brew 2-pack x3,660,synthetic
+DB10321,,TEST-CUST-0059,Tara C,2026-11-03T14:26:00,delivered,Delhivery,DE00010321,201301,Instant Coffee x1,249,synthetic
+DB10322,,TEST-CUST-0018,Kabir N,2026-10-10T11:56:00,packed,,,302017,Cold Brew 6-pack x1,540,synthetic
+DB10323,,TEST-CUST-0072,Ishaan D,2026-10-17T15:43:00,delivered,DTDC,DT00010323,500081,Instant Coffee x3,747,synthetic
+DB10324,,TEST-CUST-0018,Kabir N,2026-10-12T15:00:00,delivered,Delhivery,DE00010324,302017,Cold Brew 2-pack x2,440,synthetic
+DB10325,,TEST-CUST-0058,Vivaan B,2026-10-20T12:25:00,delivered,Delhivery,DE00010325,500081,Brew Starter Kit x2,1798,synthetic
+DB10326,,TEST-CUST-0074,Sara J,2026-08-21T10:19:00,delivered,DTDC,DT00010326,302017,Cold Brew 2-pack x3,660,synthetic
+DB10327,,TEST-CUST-0049,Sara J,2026-11-18T17:09:00,delivered,DTDC,DT00010327,600042,Instant Coffee x3,747,synthetic
+DB10328,,TEST-CUST-0074,Sara J,2026-09-03T10:54:00,shipped,India Post,IN00010328,302017,Beans 250g x1,399,synthetic
+DB10329,,TEST-CUST-0053,Sara J,2026-10-03T12:15:00,delivered,India Post,IN00010329,201301,Brew Starter Kit x2,1798,synthetic
+DB10330,,TEST-CUST-0065,Aarav M,2026-11-09T11:23:00,packed,,,700091,Cold Brew 6-pack x3,1620,synthetic
+DB10331,,TEST-CUST-0021,Aditi W,2026-09-05T10:25:00,delivered,India Post,IN00010331,201301,Beans 250g x1,399,synthetic
+DB10332,,TEST-CUST-0025,Aditi W,2026-10-02T12:13:00,delivered,Delhivery,DE00010332,682030,Cold Brew 6-pack x3,1620,synthetic
+DB10333,,TEST-CUST-0044,Sara J,2026-11-20T18:48:00,packed,,,682030,Instant Coffee x1,249,synthetic
+DB10334,,TEST-CUST-0060,Myra G,2026-08-22T17:45:00,shipped,India Post,IN00010334,110017,Cold Brew 6-pack x1,540,synthetic
+DB10335,,TEST-CUST-0046,Anaya P,2026-08-24T10:24:00,shipped,DTDC,DT00010335,400050,Brew Starter Kit x1,899,synthetic
+DB10336,,TEST-CUST-0024,Aditi W,2026-11-22T18:43:00,delivered,India Post,IN00010336,400050,Beans 250g x2,798,synthetic
+DB10337,,TEST-CUST-0028,Myra G,2026-12-11T13:48:00,delivered,BlueDart,BL00010337,411001,Cold Brew 2-pack x1,220,synthetic
+DB10338,,TEST-CUST-0075,Aarav M,2026-10-23T13:09:00,shipped,BlueDart,BL00010338,411001,Brew Starter Kit x1,899,synthetic
+DB10339,,TEST-CUST-0027,Myra G,2026-09-27T14:25:00,shipped,DTDC,DT00010339,411001,Instant Coffee x3,747,synthetic
+DB10340,,TEST-CUST-0015,Arjun V,2026-11-12T11:09:00,shipped,BlueDart,BL00010340,302017,Cold Brew 2-pack x2,440,synthetic
+DB10341,,TEST-CUST-0018,Kabir N,2026-09-13T11:59:00,shipped,DTDC,DT00010341,302017,Beans 250g x3,1197,synthetic
+DB10342,,TEST-CUST-0028,Myra G,2026-10-23T09:03:00,packed,,,411001,Beans 250g x2,798,synthetic
+DB10343,,TEST-CUST-0011,Diya S,2026-11-22T17:07:00,shipped,India Post,IN00010343,201301,Instant Coffee x2,498,synthetic
+DB10344,,TEST-CUST-0067,Kabir N,2026-10-01T14:19:00,shipped,Delhivery,DE00010344,682030,Beans 250g x1,399,synthetic
+DB10345,,TEST-CUST-0023,Aditi W,2026-11-06T10:46:00,shipped,India Post,IN00010345,700091,Brew Starter Kit x2,1798,synthetic
+DB10346,,TEST-CUST-0073,Sara J,2026-12-02T15:00:00,shipped,India Post,IN00010346,600042,Cold Brew 2-pack x1,220,synthetic
+DB10347,,TEST-CUST-0074,Sara J,2026-09-17T09:48:00,returned,DTDC,DT00010347,302017,Instant Coffee x1,249,synthetic
+DB10348,,TEST-CUST-0038,Tara C,2026-10-17T16:54:00,packed,,,411001,Beans 250g x1,399,synthetic
+DB10349,,TEST-CUST-0028,Myra G,2026-09-03T16:47:00,packed,,,411001,Cold Brew 2-pack x3,660,synthetic
+DB10350,,TEST-CUST-0055,Tara C,2026-10-07T09:10:00,returned,DTDC,DT00010350,411001,Cold Brew 6-pack x2,1080,synthetic
+DB10351,,TEST-CUST-0033,Ishaan D,2026-10-12T16:51:00,delivered,India Post,IN00010351,411001,Cold Brew 2-pack x1,220,synthetic
+DB10352,,TEST-CUST-0054,Kabir N,2026-10-05T14:26:00,packed,,,400050,Instant Coffee x2,498,synthetic
+DB10353,,TEST-CUST-0039,Ishaan D,2026-10-04T11:30:00,delivered,India Post,IN00010353,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10354,,TEST-CUST-0016,Diya S,2026-11-18T13:37:00,delivered,Delhivery,DE00010354,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10355,,TEST-CUST-0078,Sara J,2026-12-09T13:34:00,shipped,India Post,IN00010355,600042,Beans 250g x3,1197,synthetic
+DB10356,,TEST-CUST-0013,Aditi W,2026-09-05T10:18:00,delivered,India Post,IN00010356,682030,Brew Starter Kit x1,899,synthetic
+DB10357,,TEST-CUST-0045,Sara J,2026-10-15T12:47:00,delivered,Delhivery,DE00010357,560034,Instant Coffee x3,747,synthetic
+DB10358,,TEST-CUST-0054,Kabir N,2026-12-01T17:53:00,delivered,BlueDart,BL00010358,400050,Beans 250g x3,1197,synthetic
+DB10359,,TEST-CUST-0044,Sara J,2026-08-17T15:05:00,delivered,India Post,IN00010359,682030,Cold Brew 2-pack x1,220,synthetic
+DB10360,,TEST-CUST-0079,Aarav M,2026-09-29T16:18:00,shipped,Delhivery,DE00010360,400050,Brew Starter Kit x2,1798,synthetic
+DB10361,,TEST-CUST-0064,Reyansh L,2026-11-09T13:59:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10362,,TEST-CUST-0074,Sara J,2026-09-08T09:18:00,delivered,India Post,IN00010362,302017,Instant Coffee x1,249,synthetic
+DB10363,,TEST-CUST-0047,Vivaan B,2026-11-02T09:13:00,delivered,India Post,IN00010363,700091,Beans 250g x2,798,synthetic
+DB10364,,TEST-CUST-0059,Tara C,2026-10-25T14:22:00,delivered,India Post,IN00010364,201301,Cold Brew 6-pack x1,540,synthetic
+DB10365,,TEST-CUST-0061,Diya S,2026-10-09T09:48:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10366,,TEST-CUST-0053,Sara J,2026-08-07T12:24:00,packed,,,201301,Cold Brew 6-pack x1,540,synthetic
+DB10367,,TEST-CUST-0038,Tara C,2026-11-16T11:59:00,delivered,BlueDart,BL00010367,411001,Beans 250g x3,1197,synthetic
+DB10368,,TEST-CUST-0070,Reyansh L,2026-09-20T14:47:00,packed,,,600042,Instant Coffee x2,498,synthetic
+DB10369,,TEST-CUST-0051,Ishaan D,2026-08-03T13:41:00,shipped,BlueDart,BL00010369,700091,Brew Starter Kit x1,899,synthetic
+DB10370,,TEST-CUST-0044,Sara J,2026-09-08T14:13:00,packed,,,682030,Instant Coffee x2,498,synthetic
+DB10371,,TEST-CUST-0023,Aditi W,2026-09-16T13:15:00,shipped,BlueDart,BL00010371,700091,Brew Starter Kit x1,899,synthetic
+DB10372,,TEST-CUST-0005,Anaya P,2026-09-18T10:25:00,packed,,,110017,Beans 250g x1,399,synthetic
+DB10373,,TEST-CUST-0025,Aditi W,2026-10-01T13:16:00,delivered,BlueDart,BL00010373,682030,Cold Brew 6-pack x1,540,synthetic
+DB10374,,TEST-CUST-0041,Kabir N,2026-10-04T11:06:00,delivered,BlueDart,BL00010374,700091,Instant Coffee x2,498,synthetic
+DB10375,,TEST-CUST-0008,Ishaan D,2026-10-13T11:23:00,returned,BlueDart,BL00010375,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10376,,TEST-CUST-0043,Arjun V,2026-11-16T10:39:00,packed,,,682030,Cold Brew 6-pack x2,1080,synthetic
+DB10377,,TEST-CUST-0055,Tara C,2026-11-19T16:45:00,delivered,India Post,IN00010377,411001,Instant Coffee x2,498,synthetic
+DB10378,,TEST-CUST-0022,Sara J,2026-09-05T15:41:00,packed,,,201301,Cold Brew 2-pack x3,660,synthetic
+DB10379,,TEST-CUST-0041,Kabir N,2026-09-25T11:19:00,delivered,India Post,IN00010379,700091,Beans 250g x2,798,synthetic
+DB10380,,TEST-CUST-0022,Sara J,2026-12-05T11:03:00,shipped,BlueDart,BL00010380,201301,Brew Starter Kit x2,1798,synthetic
+DB10381,,TEST-CUST-0021,Aditi W,2026-11-08T18:45:00,shipped,India Post,IN00010381,201301,Cold Brew 6-pack x1,540,synthetic
+DB10382,,TEST-CUST-0075,Aarav M,2026-10-19T11:23:00,delivered,DTDC,DT00010382,411001,Brew Starter Kit x3,2697,synthetic
+DB10383,,TEST-CUST-0057,Myra G,2026-09-09T11:07:00,packed,,,110017,Instant Coffee x3,747,synthetic
+DB10384,,TEST-CUST-0076,Anaya P,2026-08-28T18:43:00,returned,BlueDart,BL00010384,500081,Brew Starter Kit x1,899,synthetic
+DB10385,,TEST-CUST-0016,Diya S,2026-10-01T12:20:00,delivered,DTDC,DT00010385,500081,Cold Brew 6-pack x1,540,synthetic
+DB10386,,TEST-CUST-0001,Aditi W,2026-10-19T13:17:00,shipped,Delhivery,DE00010386,600042,Beans 250g x1,399,synthetic
+DB10387,,TEST-CUST-0078,Sara J,2026-12-07T14:11:00,shipped,Delhivery,DE00010387,600042,Instant Coffee x3,747,synthetic
+DB10388,,TEST-CUST-0052,Vivaan B,2026-11-16T15:30:00,shipped,India Post,IN00010388,201301,Brew Starter Kit x2,1798,synthetic
+DB10389,,TEST-CUST-0023,Aditi W,2026-11-15T14:42:00,packed,,,700091,Brew Starter Kit x2,1798,synthetic
+DB10390,,TEST-CUST-0044,Sara J,2026-09-07T11:14:00,packed,,,682030,Cold Brew 2-pack x1,220,synthetic
+DB10391,,TEST-CUST-0055,Tara C,2026-11-22T17:12:00,delivered,DTDC,DT00010391,411001,Cold Brew 6-pack x3,1620,synthetic
+DB10392,,TEST-CUST-0039,Ishaan D,2026-08-12T14:01:00,shipped,BlueDart,BL00010392,560034,Cold Brew 2-pack x2,440,synthetic
+DB10393,,TEST-CUST-0048,Ishaan D,2026-11-28T16:56:00,shipped,DTDC,DT00010393,560034,Beans 250g x2,798,synthetic
+DB10394,,TEST-CUST-0026,Aditi W,2026-11-07T18:39:00,shipped,Delhivery,DE00010394,411001,Beans 250g x1,399,synthetic
+DB10395,,TEST-CUST-0075,Aarav M,2026-11-20T09:44:00,shipped,BlueDart,BL00010395,411001,Cold Brew 2-pack x2,440,synthetic
+DB10396,,TEST-CUST-0019,Reyansh L,2026-11-01T10:04:00,delivered,DTDC,DT00010396,600042,Cold Brew 2-pack x1,220,synthetic
+DB10397,,TEST-CUST-0004,Arjun V,2026-09-03T18:13:00,delivered,BlueDart,BL00010397,500081,Brew Starter Kit x3,2697,synthetic
+DB10398,,TEST-CUST-0073,Sara J,2026-09-15T10:06:00,packed,,,600042,Cold Brew 2-pack x1,220,synthetic
+DB10399,,TEST-CUST-0048,Ishaan D,2026-09-08T12:46:00,delivered,DTDC,DT00010399,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10400,,TEST-CUST-0021,Aditi W,2026-11-29T11:10:00,packed,,,201301,Instant Coffee x3,747,synthetic
+DB10401,,TEST-CUST-0019,Reyansh L,2026-09-23T09:03:00,delivered,India Post,IN00010401,600042,Beans 250g x2,798,synthetic
+DB10402,,TEST-CUST-0073,Sara J,2026-10-06T09:27:00,shipped,BlueDart,BL00010402,600042,Beans 250g x3,1197,synthetic
+DB10403,,TEST-CUST-0075,Aarav M,2026-10-27T10:36:00,delivered,India Post,IN00010403,411001,Beans 250g x1,399,synthetic
+DB10404,,TEST-CUST-0056,Tara C,2026-09-01T10:51:00,shipped,Delhivery,DE00010404,400050,Brew Starter Kit x1,899,synthetic
+DB10405,,TEST-CUST-0011,Diya S,2026-08-30T11:29:00,delivered,BlueDart,BL00010405,201301,Instant Coffee x2,498,synthetic
+DB10406,,TEST-CUST-0057,Myra G,2026-08-09T11:14:00,delivered,India Post,IN00010406,110017,Beans 250g x2,798,synthetic
+DB10407,,TEST-CUST-0062,Aditi W,2026-11-13T09:11:00,delivered,BlueDart,BL00010407,201301,Beans 250g x2,798,synthetic
+DB10408,,TEST-CUST-0078,Sara J,2026-10-12T09:54:00,delivered,Delhivery,DE00010408,600042,Brew Starter Kit x1,899,synthetic
+DB10409,,TEST-CUST-0002,Aditi W,2026-12-04T09:29:00,packed,,,110017,Cold Brew 6-pack x1,540,synthetic
+DB10410,,TEST-CUST-0067,Kabir N,2026-10-10T15:14:00,packed,,,682030,Cold Brew 2-pack x3,660,synthetic
+DB10411,,TEST-CUST-0072,Ishaan D,2026-11-29T17:18:00,packed,,,500081,Brew Starter Kit x3,2697,synthetic
+DB10412,,TEST-CUST-0032,Ishaan D,2026-11-21T18:51:00,delivered,Delhivery,DE00010412,400050,Brew Starter Kit x3,2697,synthetic
+DB10413,,TEST-CUST-0067,Kabir N,2026-10-19T16:41:00,shipped,BlueDart,BL00010413,682030,Brew Starter Kit x1,899,synthetic
+DB10414,,TEST-CUST-0063,Tara C,2026-11-30T14:01:00,packed,,,411001,Cold Brew 2-pack x3,660,synthetic
+DB10415,,TEST-CUST-0035,Reyansh L,2026-08-11T16:30:00,delivered,BlueDart,BL00010415,500081,Brew Starter Kit x2,1798,synthetic
+DB10416,,TEST-CUST-0078,Sara J,2026-08-15T17:19:00,shipped,Delhivery,DE00010416,600042,Cold Brew 2-pack x2,440,synthetic
+DB10417,,TEST-CUST-0014,Vivaan B,2026-10-16T16:00:00,delivered,DTDC,DT00010417,400050,Cold Brew 6-pack x1,540,synthetic
+DB10418,,TEST-CUST-0017,Tara C,2026-10-15T12:36:00,shipped,Delhivery,DE00010418,302017,Cold Brew 2-pack x1,220,synthetic
+DB10419,,TEST-CUST-0041,Kabir N,2026-10-14T09:45:00,delivered,BlueDart,BL00010419,700091,Cold Brew 2-pack x3,660,synthetic
+DB10420,,TEST-CUST-0044,Sara J,2026-08-04T18:43:00,delivered,Delhivery,DE00010420,682030,Instant Coffee x2,498,synthetic
+DB10421,,TEST-CUST-0021,Aditi W,2026-08-27T18:12:00,returned,India Post,IN00010421,201301,Instant Coffee x2,498,synthetic
+DB10422,,TEST-CUST-0016,Diya S,2026-10-19T16:19:00,shipped,Delhivery,DE00010422,500081,Instant Coffee x1,249,synthetic
+DB10423,,TEST-CUST-0016,Diya S,2026-10-07T17:49:00,shipped,Delhivery,DE00010423,500081,Brew Starter Kit x3,2697,synthetic
+DB10424,,TEST-CUST-0055,Tara C,2026-08-01T10:39:00,shipped,Delhivery,DE00010424,411001,Cold Brew 2-pack x1,220,synthetic
+DB10425,,TEST-CUST-0045,Sara J,2026-11-24T18:49:00,shipped,Delhivery,DE00010425,560034,Instant Coffee x2,498,synthetic
+DB10426,,TEST-CUST-0062,Aditi W,2026-11-05T12:51:00,delivered,DTDC,DT00010426,201301,Brew Starter Kit x1,899,synthetic
+DB10427,,TEST-CUST-0064,Reyansh L,2026-09-20T17:36:00,delivered,DTDC,DT00010427,600042,Beans 250g x3,1197,synthetic
+DB10428,,TEST-CUST-0021,Aditi W,2026-11-08T11:08:00,delivered,DTDC,DT00010428,201301,Brew Starter Kit x2,1798,synthetic
+DB10429,,TEST-CUST-0030,Aarav M,2026-08-30T15:25:00,shipped,India Post,IN00010429,400050,Cold Brew 2-pack x1,220,synthetic
+DB10430,,TEST-CUST-0052,Vivaan B,2026-10-22T18:32:00,delivered,Delhivery,DE00010430,201301,Beans 250g x1,399,synthetic
+DB10431,,TEST-CUST-0014,Vivaan B,2026-10-03T11:51:00,delivered,DTDC,DT00010431,400050,Cold Brew 2-pack x2,440,synthetic
+DB10432,,TEST-CUST-0067,Kabir N,2026-09-30T10:16:00,delivered,Delhivery,DE00010432,682030,Instant Coffee x3,747,synthetic
+DB10433,,TEST-CUST-0012,Myra G,2026-11-24T12:40:00,delivered,India Post,IN00010433,560034,Cold Brew 6-pack x1,540,synthetic
+DB10434,,TEST-CUST-0036,Kabir N,2026-11-23T14:59:00,delivered,Delhivery,DE00010434,110017,Brew Starter Kit x3,2697,synthetic
+DB10435,,TEST-CUST-0028,Myra G,2026-10-29T15:27:00,packed,,,411001,Cold Brew 6-pack x1,540,synthetic
+DB10436,,TEST-CUST-0065,Aarav M,2026-09-10T09:14:00,delivered,Delhivery,DE00010436,700091,Brew Starter Kit x1,899,synthetic
+DB10437,,TEST-CUST-0066,Aarav M,2026-08-31T15:47:00,returned,DTDC,DT00010437,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10438,,TEST-CUST-0030,Aarav M,2026-10-10T13:46:00,delivered,India Post,IN00010438,400050,Cold Brew 2-pack x1,220,synthetic
+DB10439,,TEST-CUST-0024,Aditi W,2026-10-02T12:01:00,shipped,DTDC,DT00010439,400050,Brew Starter Kit x1,899,synthetic
+DB10440,,TEST-CUST-0034,Ishaan D,2026-08-01T17:09:00,packed,,,600042,Cold Brew 2-pack x2,440,synthetic
+DB10441,,TEST-CUST-0062,Aditi W,2026-12-09T11:12:00,returned,DTDC,DT00010441,201301,Cold Brew 2-pack x3,660,synthetic
+DB10442,,TEST-CUST-0066,Aarav M,2026-12-09T10:54:00,shipped,Delhivery,DE00010442,302017,Beans 250g x1,399,synthetic
+DB10443,,TEST-CUST-0025,Aditi W,2026-09-10T14:22:00,packed,,,682030,Brew Starter Kit x1,899,synthetic
+DB10444,,TEST-CUST-0022,Sara J,2026-10-08T10:30:00,delivered,DTDC,DT00010444,201301,Brew Starter Kit x3,2697,synthetic
+DB10445,,TEST-CUST-0044,Sara J,2026-09-12T18:45:00,shipped,DTDC,DT00010445,682030,Beans 250g x3,1197,synthetic
+DB10446,,TEST-CUST-0076,Anaya P,2026-11-01T16:16:00,packed,,,500081,Instant Coffee x1,249,synthetic
+DB10447,,TEST-CUST-0054,Kabir N,2026-11-16T13:05:00,delivered,Delhivery,DE00010447,400050,Instant Coffee x2,498,synthetic
+DB10448,,TEST-CUST-0054,Kabir N,2026-08-08T15:26:00,shipped,India Post,IN00010448,400050,Beans 250g x2,798,synthetic
+DB10449,,TEST-CUST-0009,Vivaan B,2026-08-11T13:22:00,delivered,India Post,IN00010449,700091,Beans 250g x3,1197,synthetic
+DB10450,,TEST-CUST-0032,Ishaan D,2026-12-04T11:34:00,delivered,BlueDart,BL00010450,400050,Beans 250g x2,798,synthetic
+DB10451,,TEST-CUST-0060,Myra G,2026-10-15T15:03:00,delivered,Delhivery,DE00010451,110017,Beans 250g x2,798,synthetic
+DB10452,,TEST-CUST-0080,Myra G,2026-09-24T18:10:00,packed,,,700091,Brew Starter Kit x3,2697,synthetic
+DB10453,,TEST-CUST-0066,Aarav M,2026-08-24T15:04:00,shipped,Delhivery,DE00010453,302017,Cold Brew 6-pack x1,540,synthetic
+DB10454,,TEST-CUST-0010,Vivaan B,2026-09-05T09:29:00,returned,Delhivery,DE00010454,400050,Brew Starter Kit x3,2697,synthetic
+DB10455,,TEST-CUST-0008,Ishaan D,2026-09-07T13:56:00,delivered,BlueDart,BL00010455,201301,Beans 250g x1,399,synthetic
+DB10456,,TEST-CUST-0058,Vivaan B,2026-10-17T09:10:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB10457,,TEST-CUST-0047,Vivaan B,2026-11-21T16:25:00,shipped,BlueDart,BL00010457,700091,Instant Coffee x1,249,synthetic
+DB10458,,TEST-CUST-0060,Myra G,2026-10-18T10:05:00,delivered,India Post,IN00010458,110017,Cold Brew 6-pack x2,1080,synthetic
+DB10459,,TEST-CUST-0042,Ishaan D,2026-09-12T17:03:00,shipped,DTDC,DT00010459,500081,Cold Brew 6-pack x1,540,synthetic
+DB10460,,TEST-CUST-0001,Aditi W,2026-10-29T10:52:00,delivered,India Post,IN00010460,600042,Instant Coffee x3,747,synthetic
+DB10461,,TEST-CUST-0067,Kabir N,2026-09-23T13:11:00,delivered,Delhivery,DE00010461,682030,Brew Starter Kit x1,899,synthetic
+DB10462,,TEST-CUST-0031,Sara J,2026-10-28T13:52:00,shipped,BlueDart,BL00010462,500081,Instant Coffee x1,249,synthetic
+DB10463,,TEST-CUST-0066,Aarav M,2026-12-06T10:45:00,shipped,Delhivery,DE00010463,302017,Cold Brew 2-pack x2,440,synthetic
+DB10464,,TEST-CUST-0022,Sara J,2026-09-03T14:27:00,delivered,DTDC,DT00010464,201301,Cold Brew 2-pack x3,660,synthetic
+DB10465,,TEST-CUST-0057,Myra G,2026-08-30T18:21:00,delivered,BlueDart,BL00010465,110017,Cold Brew 6-pack x1,540,synthetic
+DB10466,,TEST-CUST-0058,Vivaan B,2026-10-03T17:24:00,shipped,India Post,IN00010466,500081,Brew Starter Kit x3,2697,synthetic
+DB10467,,TEST-CUST-0004,Arjun V,2026-12-03T18:05:00,packed,,,500081,Brew Starter Kit x3,2697,synthetic
+DB10468,,TEST-CUST-0004,Arjun V,2026-11-16T18:50:00,returned,Delhivery,DE00010468,500081,Beans 250g x1,399,synthetic
+DB10469,,TEST-CUST-0054,Kabir N,2026-12-13T12:49:00,packed,,,400050,Cold Brew 2-pack x1,220,synthetic
+DB10470,,TEST-CUST-0036,Kabir N,2026-10-02T16:39:00,returned,India Post,IN00010470,110017,Beans 250g x3,1197,synthetic
+DB10471,,TEST-CUST-0010,Vivaan B,2026-11-16T18:26:00,packed,,,400050,Cold Brew 2-pack x3,660,synthetic
+DB10472,,TEST-CUST-0061,Diya S,2026-11-23T15:28:00,delivered,Delhivery,DE00010472,560034,Cold Brew 2-pack x1,220,synthetic
+DB10473,,TEST-CUST-0021,Aditi W,2026-10-26T12:08:00,shipped,India Post,IN00010473,201301,Beans 250g x3,1197,synthetic
+DB10474,,TEST-CUST-0065,Aarav M,2026-08-24T12:27:00,delivered,BlueDart,BL00010474,700091,Brew Starter Kit x3,2697,synthetic
+DB10475,,TEST-CUST-0055,Tara C,2026-11-07T18:16:00,packed,,,411001,Cold Brew 2-pack x1,220,synthetic
+DB10476,,TEST-CUST-0020,Vivaan B,2026-11-05T18:08:00,shipped,India Post,IN00010476,411001,Cold Brew 6-pack x3,1620,synthetic
+DB10477,,TEST-CUST-0045,Sara J,2026-11-06T12:31:00,delivered,India Post,IN00010477,560034,Cold Brew 6-pack x2,1080,synthetic
+DB10478,,TEST-CUST-0035,Reyansh L,2026-10-29T15:28:00,delivered,India Post,IN00010478,500081,Brew Starter Kit x2,1798,synthetic
+DB10479,,TEST-CUST-0039,Ishaan D,2026-10-04T13:42:00,shipped,Delhivery,DE00010479,560034,Instant Coffee x2,498,synthetic
+DB10480,,TEST-CUST-0037,Sara J,2026-10-25T17:40:00,shipped,DTDC,DT00010480,700091,Cold Brew 6-pack x1,540,synthetic
+DB10481,,TEST-CUST-0069,Sara J,2026-08-24T16:38:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10482,,TEST-CUST-0034,Ishaan D,2026-11-27T12:59:00,packed,,,600042,Beans 250g x1,399,synthetic
+DB10483,,TEST-CUST-0033,Ishaan D,2026-08-11T12:14:00,packed,,,411001,Cold Brew 6-pack x3,1620,synthetic
+DB10484,,TEST-CUST-0037,Sara J,2026-12-02T15:37:00,shipped,Delhivery,DE00010484,700091,Cold Brew 2-pack x1,220,synthetic
+DB10485,,TEST-CUST-0028,Myra G,2026-11-28T16:16:00,delivered,Delhivery,DE00010485,411001,Beans 250g x2,798,synthetic
+DB10486,,TEST-CUST-0037,Sara J,2026-11-13T12:59:00,packed,,,700091,Instant Coffee x1,249,synthetic
+DB10487,,TEST-CUST-0075,Aarav M,2026-10-27T14:13:00,shipped,India Post,IN00010487,411001,Brew Starter Kit x3,2697,synthetic
+DB10488,,TEST-CUST-0001,Aditi W,2026-10-22T16:02:00,shipped,DTDC,DT00010488,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10489,,TEST-CUST-0062,Aditi W,2026-10-02T15:05:00,returned,DTDC,DT00010489,201301,Cold Brew 6-pack x3,1620,synthetic
+DB10490,,TEST-CUST-0016,Diya S,2026-09-06T16:16:00,delivered,DTDC,DT00010490,500081,Cold Brew 6-pack x1,540,synthetic
+DB10491,,TEST-CUST-0011,Diya S,2026-10-26T16:05:00,delivered,Delhivery,DE00010491,201301,Instant Coffee x1,249,synthetic
+DB10492,,TEST-CUST-0073,Sara J,2026-11-06T14:48:00,delivered,BlueDart,BL00010492,600042,Instant Coffee x2,498,synthetic
+DB10493,,TEST-CUST-0002,Aditi W,2026-08-24T10:19:00,packed,,,110017,Instant Coffee x1,249,synthetic
+DB10494,,TEST-CUST-0050,Aarav M,2026-12-05T15:53:00,delivered,DTDC,DT00010494,600042,Beans 250g x3,1197,synthetic
+DB10495,,TEST-CUST-0063,Tara C,2026-10-07T15:37:00,packed,,,411001,Instant Coffee x2,498,synthetic
+DB10496,,TEST-CUST-0031,Sara J,2026-09-10T17:09:00,delivered,DTDC,DT00010496,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10497,,TEST-CUST-0052,Vivaan B,2026-08-18T14:17:00,packed,,,201301,Beans 250g x3,1197,synthetic
+DB10498,,TEST-CUST-0043,Arjun V,2026-10-04T14:42:00,delivered,India Post,IN00010498,682030,Beans 250g x2,798,synthetic
+DB10499,,TEST-CUST-0016,Diya S,2026-08-26T14:54:00,shipped,Delhivery,DE00010499,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10500,,TEST-CUST-0057,Myra G,2026-11-09T15:03:00,delivered,DTDC,DT00010500,110017,Brew Starter Kit x2,1798,synthetic
+DB10501,,TEST-CUST-0017,Tara C,2026-10-12T14:05:00,delivered,India Post,IN00010501,302017,Instant Coffee x2,498,synthetic
+DB10502,,TEST-CUST-0040,Myra G,2026-10-04T16:47:00,delivered,Delhivery,DE00010502,400050,Brew Starter Kit x3,2697,synthetic
+DB10503,,TEST-CUST-0041,Kabir N,2026-08-18T11:35:00,packed,,,700091,Beans 250g x1,399,synthetic
+DB10504,,TEST-CUST-0055,Tara C,2026-08-25T13:57:00,delivered,India Post,IN00010504,411001,Cold Brew 2-pack x2,440,synthetic
+DB10505,,TEST-CUST-0049,Sara J,2026-08-04T11:45:00,delivered,Delhivery,DE00010505,600042,Instant Coffee x1,249,synthetic
+DB10506,,TEST-CUST-0048,Ishaan D,2026-11-27T11:46:00,packed,,,560034,Beans 250g x2,798,synthetic
+DB10507,,TEST-CUST-0006,Myra G,2026-09-30T16:13:00,delivered,DTDC,DT00010507,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10508,,TEST-CUST-0019,Reyansh L,2026-12-08T14:25:00,delivered,Delhivery,DE00010508,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10509,,TEST-CUST-0066,Aarav M,2026-09-29T16:40:00,packed,,,302017,Instant Coffee x3,747,synthetic
+DB10510,,TEST-CUST-0049,Sara J,2026-11-06T09:30:00,packed,,,600042,Instant Coffee x3,747,synthetic
+DB10511,,TEST-CUST-0036,Kabir N,2026-10-27T13:49:00,shipped,BlueDart,BL00010511,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10512,,TEST-CUST-0016,Diya S,2026-10-26T14:43:00,shipped,DTDC,DT00010512,500081,Cold Brew 2-pack x1,220,synthetic
+DB10513,,TEST-CUST-0018,Kabir N,2026-11-19T15:09:00,shipped,India Post,IN00010513,302017,Brew Starter Kit x3,2697,synthetic
+DB10514,,TEST-CUST-0076,Anaya P,2026-10-10T18:10:00,shipped,India Post,IN00010514,500081,Brew Starter Kit x1,899,synthetic
+DB10515,,TEST-CUST-0058,Vivaan B,2026-10-30T14:59:00,delivered,BlueDart,BL00010515,500081,Beans 250g x3,1197,synthetic
+DB10516,,TEST-CUST-0076,Anaya P,2026-11-24T14:11:00,shipped,Delhivery,DE00010516,500081,Cold Brew 6-pack x1,540,synthetic
+DB10517,,TEST-CUST-0070,Reyansh L,2026-11-10T16:18:00,packed,,,600042,Cold Brew 6-pack x1,540,synthetic
+DB10518,,TEST-CUST-0061,Diya S,2026-09-04T14:55:00,delivered,DTDC,DT00010518,560034,Beans 250g x2,798,synthetic
+DB10519,,TEST-CUST-0034,Ishaan D,2026-09-25T12:11:00,delivered,BlueDart,BL00010519,600042,Beans 250g x1,399,synthetic
+DB10520,,TEST-CUST-0013,Aditi W,2026-08-07T15:35:00,packed,,,682030,Cold Brew 6-pack x3,1620,synthetic
+DB10521,,TEST-CUST-0010,Vivaan B,2026-11-01T10:28:00,delivered,Delhivery,DE00010521,400050,Cold Brew 2-pack x3,660,synthetic
+DB10522,,TEST-CUST-0079,Aarav M,2026-11-06T09:47:00,packed,,,400050,Instant Coffee x2,498,synthetic
+DB10523,,TEST-CUST-0037,Sara J,2026-10-22T14:15:00,packed,,,700091,Cold Brew 2-pack x1,220,synthetic
+DB10524,,TEST-CUST-0079,Aarav M,2026-09-19T10:50:00,delivered,BlueDart,BL00010524,400050,Brew Starter Kit x3,2697,synthetic
+DB10525,,TEST-CUST-0027,Myra G,2026-10-24T09:26:00,delivered,BlueDart,BL00010525,411001,Beans 250g x3,1197,synthetic
+DB10526,,TEST-CUST-0036,Kabir N,2026-09-19T13:48:00,delivered,BlueDart,BL00010526,110017,Cold Brew 2-pack x1,220,synthetic
+DB10527,,TEST-CUST-0080,Myra G,2026-10-14T10:04:00,packed,,,700091,Cold Brew 6-pack x3,1620,synthetic
+DB10528,,TEST-CUST-0035,Reyansh L,2026-11-13T14:47:00,shipped,DTDC,DT00010528,500081,Beans 250g x2,798,synthetic
+DB10529,,TEST-CUST-0051,Ishaan D,2026-09-17T13:57:00,shipped,BlueDart,BL00010529,700091,Beans 250g x1,399,synthetic
+DB10530,,TEST-CUST-0060,Myra G,2026-10-17T12:41:00,delivered,Delhivery,DE00010530,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10531,,TEST-CUST-0039,Ishaan D,2026-09-22T09:50:00,shipped,BlueDart,BL00010531,560034,Beans 250g x1,399,synthetic
+DB10532,,TEST-CUST-0080,Myra G,2026-11-06T17:59:00,delivered,India Post,IN00010532,700091,Brew Starter Kit x2,1798,synthetic
+DB10533,,TEST-CUST-0061,Diya S,2026-11-19T10:36:00,delivered,DTDC,DT00010533,560034,Cold Brew 2-pack x3,660,synthetic
+DB10534,,TEST-CUST-0011,Diya S,2026-09-20T12:45:00,delivered,DTDC,DT00010534,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10535,,TEST-CUST-0049,Sara J,2026-11-15T17:24:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10536,,TEST-CUST-0039,Ishaan D,2026-09-15T13:23:00,delivered,Delhivery,DE00010536,560034,Beans 250g x2,798,synthetic
+DB10537,,TEST-CUST-0006,Myra G,2026-08-04T13:36:00,shipped,DTDC,DT00010537,500081,Brew Starter Kit x1,899,synthetic
+DB10538,,TEST-CUST-0028,Myra G,2026-08-29T10:08:00,delivered,BlueDart,BL00010538,411001,Beans 250g x3,1197,synthetic
+DB10539,,TEST-CUST-0015,Arjun V,2026-11-29T11:20:00,packed,,,302017,Brew Starter Kit x2,1798,synthetic
+DB10540,,TEST-CUST-0012,Myra G,2026-11-10T16:40:00,delivered,Delhivery,DE00010540,560034,Cold Brew 2-pack x3,660,synthetic
+DB10541,,TEST-CUST-0036,Kabir N,2026-08-02T13:45:00,returned,BlueDart,BL00010541,110017,Cold Brew 2-pack x2,440,synthetic
+DB10542,,TEST-CUST-0039,Ishaan D,2026-10-19T18:34:00,delivered,DTDC,DT00010542,560034,Cold Brew 2-pack x3,660,synthetic
+DB10543,,TEST-CUST-0027,Myra G,2026-08-12T11:47:00,delivered,DTDC,DT00010543,411001,Brew Starter Kit x3,2697,synthetic
+DB10544,,TEST-CUST-0046,Anaya P,2026-11-30T13:37:00,shipped,Delhivery,DE00010544,400050,Cold Brew 6-pack x1,540,synthetic
+DB10545,,TEST-CUST-0070,Reyansh L,2026-09-30T10:21:00,delivered,India Post,IN00010545,600042,Cold Brew 2-pack x2,440,synthetic
+DB10546,,TEST-CUST-0072,Ishaan D,2026-11-26T10:27:00,delivered,India Post,IN00010546,500081,Brew Starter Kit x2,1798,synthetic
+DB10547,,TEST-CUST-0035,Reyansh L,2026-12-01T17:46:00,delivered,Delhivery,DE00010547,500081,Cold Brew 2-pack x3,660,synthetic
+DB10548,,TEST-CUST-0060,Myra G,2026-08-09T15:14:00,delivered,India Post,IN00010548,110017,Brew Starter Kit x3,2697,synthetic
+DB10549,,TEST-CUST-0057,Myra G,2026-09-18T13:23:00,delivered,BlueDart,BL00010549,110017,Cold Brew 6-pack x1,540,synthetic
+DB10550,,TEST-CUST-0076,Anaya P,2026-09-29T12:40:00,shipped,DTDC,DT00010550,500081,Beans 250g x2,798,synthetic
+DB10551,,TEST-CUST-0051,Ishaan D,2026-12-06T13:59:00,shipped,India Post,IN00010551,700091,Cold Brew 2-pack x3,660,synthetic
+DB10552,,TEST-CUST-0018,Kabir N,2026-09-29T10:54:00,delivered,Delhivery,DE00010552,302017,Cold Brew 6-pack x1,540,synthetic
+DB10553,,TEST-CUST-0057,Myra G,2026-10-30T17:30:00,returned,Delhivery,DE00010553,110017,Instant Coffee x1,249,synthetic
+DB10554,,TEST-CUST-0045,Sara J,2026-11-02T18:38:00,packed,,,560034,Beans 250g x2,798,synthetic
+DB10555,,TEST-CUST-0021,Aditi W,2026-10-15T17:53:00,packed,,,201301,Cold Brew 2-pack x2,440,synthetic
+DB10556,,TEST-CUST-0032,Ishaan D,2026-09-05T12:05:00,delivered,India Post,IN00010556,400050,Cold Brew 2-pack x3,660,synthetic
+DB10557,,TEST-CUST-0025,Aditi W,2026-11-18T17:37:00,delivered,DTDC,DT00010557,682030,Cold Brew 2-pack x1,220,synthetic
+DB10558,,TEST-CUST-0012,Myra G,2026-09-23T18:20:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10559,,TEST-CUST-0054,Kabir N,2026-08-04T09:11:00,delivered,DTDC,DT00010559,400050,Instant Coffee x1,249,synthetic
+DB10560,,TEST-CUST-0006,Myra G,2026-12-12T13:01:00,shipped,DTDC,DT00010560,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10561,,TEST-CUST-0062,Aditi W,2026-08-22T09:51:00,returned,India Post,IN00010561,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10562,,TEST-CUST-0039,Ishaan D,2026-10-22T18:42:00,delivered,DTDC,DT00010562,560034,Brew Starter Kit x3,2697,synthetic
+DB10563,,TEST-CUST-0026,Aditi W,2026-11-03T18:32:00,delivered,India Post,IN00010563,411001,Instant Coffee x2,498,synthetic
+DB10564,,TEST-CUST-0031,Sara J,2026-11-14T11:53:00,delivered,Delhivery,DE00010564,500081,Cold Brew 6-pack x1,540,synthetic
+DB10565,,TEST-CUST-0072,Ishaan D,2026-08-21T15:59:00,delivered,India Post,IN00010565,500081,Brew Starter Kit x2,1798,synthetic
+DB10566,,TEST-CUST-0045,Sara J,2026-09-07T14:42:00,delivered,Delhivery,DE00010566,560034,Brew Starter Kit x3,2697,synthetic
+DB10567,,TEST-CUST-0014,Vivaan B,2026-10-01T09:02:00,delivered,Delhivery,DE00010567,400050,Beans 250g x2,798,synthetic
+DB10568,,TEST-CUST-0054,Kabir N,2026-10-21T16:02:00,shipped,DTDC,DT00010568,400050,Cold Brew 6-pack x3,1620,synthetic
+DB10569,,TEST-CUST-0077,Myra G,2026-09-29T17:44:00,delivered,BlueDart,BL00010569,302017,Instant Coffee x1,249,synthetic
+DB10570,,TEST-CUST-0066,Aarav M,2026-12-10T16:49:00,packed,,,302017,Brew Starter Kit x3,2697,synthetic
+DB10571,,TEST-CUST-0050,Aarav M,2026-10-26T15:35:00,shipped,India Post,IN00010571,600042,Cold Brew 2-pack x1,220,synthetic
+DB10572,,TEST-CUST-0027,Myra G,2026-11-19T15:08:00,packed,,,411001,Beans 250g x3,1197,synthetic
+DB10573,,TEST-CUST-0070,Reyansh L,2026-11-26T16:12:00,packed,,,600042,Instant Coffee x2,498,synthetic
+DB10574,,TEST-CUST-0006,Myra G,2026-11-25T14:23:00,delivered,India Post,IN00010574,500081,Cold Brew 2-pack x2,440,synthetic
+DB10575,,TEST-CUST-0042,Ishaan D,2026-08-23T10:48:00,shipped,India Post,IN00010575,500081,Instant Coffee x1,249,synthetic
+DB10576,,TEST-CUST-0028,Myra G,2026-08-19T18:01:00,delivered,BlueDart,BL00010576,411001,Brew Starter Kit x2,1798,synthetic
+DB10577,,TEST-CUST-0067,Kabir N,2026-10-29T16:54:00,delivered,DTDC,DT00010577,682030,Instant Coffee x1,249,synthetic
+DB10578,,TEST-CUST-0005,Anaya P,2026-11-18T17:29:00,delivered,DTDC,DT00010578,110017,Beans 250g x3,1197,synthetic
+DB10579,,TEST-CUST-0012,Myra G,2026-08-05T10:03:00,delivered,DTDC,DT00010579,560034,Instant Coffee x2,498,synthetic
+DB10580,,TEST-CUST-0044,Sara J,2026-11-26T15:22:00,shipped,Delhivery,DE00010580,682030,Cold Brew 2-pack x3,660,synthetic
+DB10581,,TEST-CUST-0080,Myra G,2026-11-11T17:36:00,delivered,Delhivery,DE00010581,700091,Beans 250g x2,798,synthetic
+DB10582,,TEST-CUST-0015,Arjun V,2026-10-03T15:54:00,delivered,India Post,IN00010582,302017,Beans 250g x3,1197,synthetic
+DB10583,,TEST-CUST-0005,Anaya P,2026-11-28T10:13:00,returned,DTDC,DT00010583,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10584,,TEST-CUST-0072,Ishaan D,2026-08-07T10:13:00,delivered,India Post,IN00010584,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10585,,TEST-CUST-0061,Diya S,2026-09-22T14:43:00,delivered,DTDC,DT00010585,560034,Beans 250g x3,1197,synthetic
+DB10586,,TEST-CUST-0011,Diya S,2026-09-04T17:10:00,packed,,,201301,Beans 250g x1,399,synthetic
+DB10587,,TEST-CUST-0055,Tara C,2026-08-27T16:29:00,shipped,BlueDart,BL00010587,411001,Cold Brew 6-pack x3,1620,synthetic
+DB10588,,TEST-CUST-0079,Aarav M,2026-10-28T15:57:00,packed,,,400050,Beans 250g x1,399,synthetic
+DB10589,,TEST-CUST-0035,Reyansh L,2026-09-19T13:53:00,delivered,Delhivery,DE00010589,500081,Beans 250g x1,399,synthetic
+DB10590,,TEST-CUST-0038,Tara C,2026-09-06T09:03:00,packed,,,411001,Brew Starter Kit x3,2697,synthetic
+DB10591,,TEST-CUST-0029,Reyansh L,2026-11-03T12:09:00,shipped,DTDC,DT00010591,302017,Beans 250g x1,399,synthetic
+DB10592,,TEST-CUST-0051,Ishaan D,2026-11-10T11:15:00,delivered,DTDC,DT00010592,700091,Instant Coffee x2,498,synthetic
+DB10593,,TEST-CUST-0065,Aarav M,2026-09-25T12:36:00,delivered,India Post,IN00010593,700091,Cold Brew 2-pack x2,440,synthetic
+DB10594,,TEST-CUST-0019,Reyansh L,2026-09-20T15:16:00,delivered,India Post,IN00010594,600042,Cold Brew 2-pack x3,660,synthetic
+DB10595,,TEST-CUST-0013,Aditi W,2026-08-14T14:24:00,shipped,BlueDart,BL00010595,682030,Cold Brew 2-pack x3,660,synthetic
+DB10596,,TEST-CUST-0050,Aarav M,2026-08-20T10:06:00,packed,,,600042,Instant Coffee x3,747,synthetic
+DB10597,,TEST-CUST-0035,Reyansh L,2026-08-08T14:56:00,delivered,India Post,IN00010597,500081,Beans 250g x1,399,synthetic
+DB10598,,TEST-CUST-0071,Vivaan B,2026-11-29T17:59:00,packed,,,201301,Beans 250g x1,399,synthetic
+DB10599,,TEST-CUST-0076,Anaya P,2026-10-12T18:52:00,packed,,,500081,Instant Coffee x1,249,synthetic
+DB10600,,TEST-CUST-0050,Aarav M,2026-08-03T13:40:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10601,,TEST-CUST-0009,Vivaan B,2026-10-08T12:11:00,delivered,Delhivery,DE00010601,700091,Beans 250g x3,1197,synthetic
+DB10602,,TEST-CUST-0031,Sara J,2026-09-05T14:17:00,delivered,DTDC,DT00010602,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10603,,TEST-CUST-0074,Sara J,2026-10-24T17:58:00,delivered,BlueDart,BL00010603,302017,Beans 250g x1,399,synthetic
+DB10604,,TEST-CUST-0033,Ishaan D,2026-10-19T12:32:00,delivered,DTDC,DT00010604,411001,Instant Coffee x2,498,synthetic
+DB10605,,TEST-CUST-0059,Tara C,2026-11-26T10:10:00,delivered,DTDC,DT00010605,201301,Instant Coffee x3,747,synthetic
+DB10606,,TEST-CUST-0031,Sara J,2026-08-30T10:11:00,delivered,DTDC,DT00010606,500081,Beans 250g x3,1197,synthetic
+DB10607,,TEST-CUST-0016,Diya S,2026-11-16T16:54:00,packed,,,500081,Beans 250g x2,798,synthetic
+DB10608,,TEST-CUST-0070,Reyansh L,2026-09-19T15:18:00,delivered,DTDC,DT00010608,600042,Cold Brew 6-pack x2,1080,synthetic
+DB10609,,TEST-CUST-0066,Aarav M,2026-10-17T10:11:00,delivered,BlueDart,BL00010609,302017,Instant Coffee x1,249,synthetic
+DB10610,,TEST-CUST-0004,Arjun V,2026-10-31T14:22:00,shipped,DTDC,DT00010610,500081,Instant Coffee x1,249,synthetic
+DB10611,,TEST-CUST-0038,Tara C,2026-10-04T12:41:00,delivered,India Post,IN00010611,411001,Beans 250g x3,1197,synthetic
+DB10612,,TEST-CUST-0042,Ishaan D,2026-11-21T09:24:00,delivered,Delhivery,DE00010612,500081,Cold Brew 2-pack x3,660,synthetic
+DB10613,,TEST-CUST-0070,Reyansh L,2026-09-06T16:07:00,packed,,,600042,Cold Brew 2-pack x1,220,synthetic
+DB10614,,TEST-CUST-0011,Diya S,2026-11-05T17:15:00,delivered,DTDC,DT00010614,201301,Cold Brew 2-pack x2,440,synthetic
+DB10615,,TEST-CUST-0039,Ishaan D,2026-11-18T13:35:00,delivered,DTDC,DT00010615,560034,Brew Starter Kit x2,1798,synthetic
+DB10616,,TEST-CUST-0080,Myra G,2026-11-06T13:39:00,delivered,BlueDart,BL00010616,700091,Cold Brew 6-pack x1,540,synthetic
+DB10617,,TEST-CUST-0068,Aditi W,2026-12-01T13:53:00,packed,,,600042,Instant Coffee x2,498,synthetic
+DB10618,,TEST-CUST-0054,Kabir N,2026-08-27T14:50:00,shipped,DTDC,DT00010618,400050,Instant Coffee x3,747,synthetic
+DB10619,,TEST-CUST-0066,Aarav M,2026-09-16T13:06:00,shipped,India Post,IN00010619,302017,Instant Coffee x3,747,synthetic
+DB10620,,TEST-CUST-0066,Aarav M,2026-11-05T18:55:00,packed,,,302017,Cold Brew 6-pack x1,540,synthetic
+DB10621,,TEST-CUST-0076,Anaya P,2026-09-25T17:10:00,shipped,BlueDart,BL00010621,500081,Brew Starter Kit x1,899,synthetic
+DB10622,,TEST-CUST-0064,Reyansh L,2026-11-06T10:18:00,delivered,BlueDart,BL00010622,600042,Cold Brew 2-pack x1,220,synthetic
+DB10623,,TEST-CUST-0072,Ishaan D,2026-11-05T11:17:00,delivered,India Post,IN00010623,500081,Brew Starter Kit x3,2697,synthetic
+DB10624,,TEST-CUST-0045,Sara J,2026-08-19T10:51:00,returned,DTDC,DT00010624,560034,Instant Coffee x3,747,synthetic
+DB10625,,TEST-CUST-0060,Myra G,2026-08-18T13:15:00,delivered,Delhivery,DE00010625,110017,Brew Starter Kit x3,2697,synthetic
+DB10626,,TEST-CUST-0080,Myra G,2026-09-11T18:43:00,shipped,BlueDart,BL00010626,700091,Brew Starter Kit x1,899,synthetic
+DB10627,,TEST-CUST-0077,Myra G,2026-08-21T09:30:00,shipped,DTDC,DT00010627,302017,Brew Starter Kit x3,2697,synthetic
+DB10628,,TEST-CUST-0031,Sara J,2026-10-17T14:54:00,delivered,DTDC,DT00010628,500081,Brew Starter Kit x3,2697,synthetic
+DB10629,,TEST-CUST-0025,Aditi W,2026-10-15T18:56:00,delivered,Delhivery,DE00010629,682030,Cold Brew 6-pack x1,540,synthetic
+DB10630,,TEST-CUST-0080,Myra G,2026-10-18T16:42:00,shipped,BlueDart,BL00010630,700091,Instant Coffee x1,249,synthetic
+DB10631,,TEST-CUST-0041,Kabir N,2026-09-04T15:37:00,delivered,India Post,IN00010631,700091,Brew Starter Kit x3,2697,synthetic
+DB10632,,TEST-CUST-0065,Aarav M,2026-09-01T09:25:00,shipped,Delhivery,DE00010632,700091,Cold Brew 6-pack x1,540,synthetic
+DB10633,,TEST-CUST-0038,Tara C,2026-09-18T17:42:00,delivered,DTDC,DT00010633,411001,Brew Starter Kit x3,2697,synthetic
+DB10634,,TEST-CUST-0070,Reyansh L,2026-11-01T09:03:00,shipped,Delhivery,DE00010634,600042,Cold Brew 6-pack x1,540,synthetic
+DB10635,,TEST-CUST-0077,Myra G,2026-12-01T11:04:00,delivered,Delhivery,DE00010635,302017,Cold Brew 2-pack x3,660,synthetic
+DB10636,,TEST-CUST-0032,Ishaan D,2026-08-11T13:04:00,delivered,BlueDart,BL00010636,400050,Cold Brew 6-pack x3,1620,synthetic
+DB10637,,TEST-CUST-0080,Myra G,2026-11-14T14:02:00,packed,,,700091,Brew Starter Kit x1,899,synthetic
+DB10638,,TEST-CUST-0006,Myra G,2026-11-13T11:09:00,delivered,DTDC,DT00010638,500081,Instant Coffee x1,249,synthetic
+DB10639,,TEST-CUST-0030,Aarav M,2026-10-12T17:06:00,delivered,DTDC,DT00010639,400050,Cold Brew 2-pack x1,220,synthetic
+DB10640,,TEST-CUST-0056,Tara C,2026-11-28T17:31:00,delivered,BlueDart,BL00010640,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10641,,TEST-CUST-0036,Kabir N,2026-11-28T13:11:00,delivered,Delhivery,DE00010641,110017,Instant Coffee x1,249,synthetic
+DB10642,,TEST-CUST-0017,Tara C,2026-10-03T12:03:00,shipped,DTDC,DT00010642,302017,Beans 250g x3,1197,synthetic
+DB10643,,TEST-CUST-0062,Aditi W,2026-10-21T14:13:00,packed,,,201301,Beans 250g x3,1197,synthetic
+DB10644,,TEST-CUST-0017,Tara C,2026-09-01T14:52:00,shipped,BlueDart,BL00010644,302017,Cold Brew 6-pack x1,540,synthetic
+DB10645,,TEST-CUST-0074,Sara J,2026-09-13T15:02:00,shipped,BlueDart,BL00010645,302017,Cold Brew 6-pack x3,1620,synthetic
+DB10646,,TEST-CUST-0027,Myra G,2026-10-27T11:38:00,packed,,,411001,Beans 250g x2,798,synthetic
+DB10647,,TEST-CUST-0022,Sara J,2026-10-02T13:53:00,shipped,DTDC,DT00010647,201301,Cold Brew 2-pack x3,660,synthetic
+DB10648,,TEST-CUST-0018,Kabir N,2026-08-16T12:55:00,delivered,India Post,IN00010648,302017,Beans 250g x3,1197,synthetic
+DB10649,,TEST-CUST-0002,Aditi W,2026-10-16T11:19:00,delivered,BlueDart,BL00010649,110017,Cold Brew 2-pack x2,440,synthetic
+DB10650,,TEST-CUST-0055,Tara C,2026-10-02T16:47:00,packed,,,411001,Instant Coffee x2,498,synthetic
+DB10651,,TEST-CUST-0080,Myra G,2026-08-09T15:30:00,delivered,BlueDart,BL00010651,700091,Cold Brew 6-pack x1,540,synthetic
+DB10652,,TEST-CUST-0045,Sara J,2026-08-31T11:40:00,delivered,DTDC,DT00010652,560034,Brew Starter Kit x2,1798,synthetic
+DB10653,,TEST-CUST-0017,Tara C,2026-09-07T17:36:00,delivered,BlueDart,BL00010653,302017,Cold Brew 2-pack x2,440,synthetic
+DB10654,,TEST-CUST-0013,Aditi W,2026-11-23T17:52:00,returned,Delhivery,DE00010654,682030,Brew Starter Kit x3,2697,synthetic
+DB10655,,TEST-CUST-0015,Arjun V,2026-11-02T16:33:00,delivered,BlueDart,BL00010655,302017,Instant Coffee x1,249,synthetic
+DB10656,,TEST-CUST-0002,Aditi W,2026-08-12T17:29:00,shipped,India Post,IN00010656,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10657,,TEST-CUST-0069,Sara J,2026-10-30T17:24:00,returned,India Post,IN00010657,600042,Brew Starter Kit x1,899,synthetic
+DB10658,,TEST-CUST-0001,Aditi W,2026-08-28T16:05:00,returned,BlueDart,BL00010658,600042,Brew Starter Kit x1,899,synthetic
+DB10659,,TEST-CUST-0071,Vivaan B,2026-08-04T17:28:00,delivered,Delhivery,DE00010659,201301,Brew Starter Kit x2,1798,synthetic
+DB10660,,TEST-CUST-0064,Reyansh L,2026-09-11T18:50:00,delivered,Delhivery,DE00010660,600042,Brew Starter Kit x1,899,synthetic
+DB10661,,TEST-CUST-0042,Ishaan D,2026-08-19T16:24:00,packed,,,500081,Brew Starter Kit x3,2697,synthetic
+DB10662,,TEST-CUST-0062,Aditi W,2026-09-02T16:49:00,delivered,DTDC,DT00010662,201301,Cold Brew 2-pack x2,440,synthetic
+DB10663,,TEST-CUST-0052,Vivaan B,2026-08-13T17:14:00,packed,,,201301,Cold Brew 2-pack x1,220,synthetic
+DB10664,,TEST-CUST-0040,Myra G,2026-11-28T10:22:00,packed,,,400050,Cold Brew 6-pack x1,540,synthetic
+DB10665,,TEST-CUST-0049,Sara J,2026-10-30T16:41:00,shipped,BlueDart,BL00010665,600042,Cold Brew 6-pack x1,540,synthetic
+DB10666,,TEST-CUST-0020,Vivaan B,2026-11-11T11:50:00,packed,,,411001,Instant Coffee x2,498,synthetic
+DB10667,,TEST-CUST-0056,Tara C,2026-08-17T09:31:00,delivered,Delhivery,DE00010667,400050,Beans 250g x1,399,synthetic
+DB10668,,TEST-CUST-0064,Reyansh L,2026-11-04T12:37:00,shipped,BlueDart,BL00010668,600042,Cold Brew 2-pack x3,660,synthetic
+DB10669,,TEST-CUST-0009,Vivaan B,2026-08-06T10:22:00,delivered,DTDC,DT00010669,700091,Beans 250g x1,399,synthetic
+DB10670,,TEST-CUST-0030,Aarav M,2026-10-18T10:14:00,packed,,,400050,Cold Brew 6-pack x1,540,synthetic
+DB10671,,TEST-CUST-0077,Myra G,2026-09-08T10:18:00,shipped,DTDC,DT00010671,302017,Instant Coffee x2,498,synthetic
+DB10672,,TEST-CUST-0047,Vivaan B,2026-09-06T16:44:00,packed,,,700091,Cold Brew 6-pack x2,1080,synthetic
+DB10673,,TEST-CUST-0050,Aarav M,2026-08-19T12:37:00,delivered,India Post,IN00010673,600042,Cold Brew 2-pack x2,440,synthetic
+DB10674,,TEST-CUST-0045,Sara J,2026-09-12T12:22:00,shipped,Delhivery,DE00010674,560034,Beans 250g x2,798,synthetic
+DB10675,,TEST-CUST-0002,Aditi W,2026-12-08T15:39:00,delivered,DTDC,DT00010675,110017,Beans 250g x3,1197,synthetic
+DB10676,,TEST-CUST-0072,Ishaan D,2026-09-18T09:20:00,delivered,India Post,IN00010676,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10677,,TEST-CUST-0005,Anaya P,2026-11-30T16:32:00,returned,BlueDart,BL00010677,110017,Beans 250g x3,1197,synthetic
+DB10678,,TEST-CUST-0051,Ishaan D,2026-08-31T12:59:00,delivered,Delhivery,DE00010678,700091,Brew Starter Kit x1,899,synthetic
+DB10679,,TEST-CUST-0058,Vivaan B,2026-10-29T14:45:00,delivered,Delhivery,DE00010679,500081,Beans 250g x3,1197,synthetic
+DB10680,,TEST-CUST-0010,Vivaan B,2026-09-15T09:33:00,delivered,DTDC,DT00010680,400050,Cold Brew 2-pack x1,220,synthetic
+DB10681,,TEST-CUST-0023,Aditi W,2026-11-09T14:45:00,shipped,India Post,IN00010681,700091,Beans 250g x3,1197,synthetic
+DB10682,,TEST-CUST-0013,Aditi W,2026-10-07T17:17:00,packed,,,682030,Instant Coffee x3,747,synthetic
+DB10683,,TEST-CUST-0026,Aditi W,2026-11-16T09:48:00,delivered,Delhivery,DE00010683,411001,Beans 250g x3,1197,synthetic
+DB10684,,TEST-CUST-0048,Ishaan D,2026-12-02T13:19:00,returned,BlueDart,BL00010684,560034,Cold Brew 6-pack x1,540,synthetic
+DB10685,,TEST-CUST-0074,Sara J,2026-10-27T17:47:00,shipped,India Post,IN00010685,302017,Cold Brew 2-pack x1,220,synthetic
+DB10686,,TEST-CUST-0027,Myra G,2026-09-03T14:30:00,packed,,,411001,Instant Coffee x2,498,synthetic
+DB10687,,TEST-CUST-0079,Aarav M,2026-09-06T16:42:00,packed,,,400050,Brew Starter Kit x1,899,synthetic
+DB10688,,TEST-CUST-0056,Tara C,2026-08-31T15:41:00,delivered,BlueDart,BL00010688,400050,Beans 250g x1,399,synthetic
+DB10689,,TEST-CUST-0072,Ishaan D,2026-11-30T09:20:00,shipped,Delhivery,DE00010689,500081,Instant Coffee x3,747,synthetic
+DB10690,,TEST-CUST-0023,Aditi W,2026-11-24T10:06:00,delivered,Delhivery,DE00010690,700091,Cold Brew 2-pack x2,440,synthetic
+DB10691,,TEST-CUST-0003,Myra G,2026-09-27T17:03:00,shipped,BlueDart,BL00010691,600042,Instant Coffee x2,498,synthetic
+DB10692,,TEST-CUST-0033,Ishaan D,2026-12-10T16:19:00,delivered,Delhivery,DE00010692,411001,Instant Coffee x1,249,synthetic
+DB10693,,TEST-CUST-0066,Aarav M,2026-09-24T13:23:00,delivered,Delhivery,DE00010693,302017,Instant Coffee x1,249,synthetic
+DB10694,,TEST-CUST-0072,Ishaan D,2026-09-23T16:55:00,packed,,,500081,Instant Coffee x3,747,synthetic
+DB10695,,TEST-CUST-0037,Sara J,2026-11-08T18:54:00,delivered,Delhivery,DE00010695,700091,Brew Starter Kit x1,899,synthetic
+DB10696,,TEST-CUST-0033,Ishaan D,2026-10-22T15:29:00,delivered,BlueDart,BL00010696,411001,Beans 250g x2,798,synthetic
+DB10697,,TEST-CUST-0013,Aditi W,2026-12-13T12:17:00,delivered,DTDC,DT00010697,682030,Beans 250g x3,1197,synthetic
+DB10698,,TEST-CUST-0021,Aditi W,2026-11-14T13:59:00,shipped,DTDC,DT00010698,201301,Cold Brew 6-pack x1,540,synthetic
+DB10699,,TEST-CUST-0041,Kabir N,2026-09-25T09:55:00,delivered,India Post,IN00010699,700091,Instant Coffee x2,498,synthetic
+DB10700,,TEST-CUST-0067,Kabir N,2026-11-24T15:03:00,shipped,Delhivery,DE00010700,682030,Beans 250g x2,798,synthetic
+DB10701,,TEST-CUST-0053,Sara J,2026-10-31T13:02:00,returned,BlueDart,BL00010701,201301,Cold Brew 6-pack x1,540,synthetic
+DB10702,,TEST-CUST-0009,Vivaan B,2026-08-05T09:54:00,delivered,Delhivery,DE00010702,700091,Cold Brew 6-pack x1,540,synthetic
+DB10703,,TEST-CUST-0018,Kabir N,2026-11-09T17:34:00,delivered,DTDC,DT00010703,302017,Cold Brew 6-pack x1,540,synthetic
+DB10704,,TEST-CUST-0038,Tara C,2026-09-26T10:27:00,delivered,BlueDart,BL00010704,411001,Cold Brew 6-pack x2,1080,synthetic
+DB10705,,TEST-CUST-0028,Myra G,2026-11-19T10:54:00,packed,,,411001,Beans 250g x3,1197,synthetic
+DB10706,,TEST-CUST-0026,Aditi W,2026-10-04T13:41:00,packed,,,411001,Beans 250g x2,798,synthetic
+DB10707,,TEST-CUST-0074,Sara J,2026-11-04T15:56:00,delivered,India Post,IN00010707,302017,Instant Coffee x3,747,synthetic
+DB10708,,TEST-CUST-0041,Kabir N,2026-10-07T13:58:00,shipped,BlueDart,BL00010708,700091,Brew Starter Kit x2,1798,synthetic
+DB10709,,TEST-CUST-0048,Ishaan D,2026-10-15T16:47:00,delivered,Delhivery,DE00010709,560034,Cold Brew 2-pack x3,660,synthetic
+DB10710,,TEST-CUST-0009,Vivaan B,2026-11-05T10:35:00,packed,,,700091,Beans 250g x3,1197,synthetic
+DB10711,,TEST-CUST-0047,Vivaan B,2026-10-16T11:13:00,packed,,,700091,Instant Coffee x3,747,synthetic
+DB10712,,TEST-CUST-0011,Diya S,2026-11-16T17:32:00,shipped,BlueDart,BL00010712,201301,Cold Brew 6-pack x1,540,synthetic
+DB10713,,TEST-CUST-0072,Ishaan D,2026-10-22T09:24:00,delivered,DTDC,DT00010713,500081,Cold Brew 2-pack x1,220,synthetic
+DB10714,,TEST-CUST-0001,Aditi W,2026-09-15T12:28:00,returned,India Post,IN00010714,600042,Brew Starter Kit x3,2697,synthetic
+DB10715,,TEST-CUST-0070,Reyansh L,2026-09-13T12:00:00,packed,,,600042,Cold Brew 6-pack x1,540,synthetic
+DB10716,,TEST-CUST-0039,Ishaan D,2026-10-06T14:25:00,shipped,DTDC,DT00010716,560034,Cold Brew 2-pack x1,220,synthetic
+DB10717,,TEST-CUST-0077,Myra G,2026-08-18T18:13:00,delivered,India Post,IN00010717,302017,Cold Brew 2-pack x3,660,synthetic
+DB10718,,TEST-CUST-0022,Sara J,2026-12-12T18:50:00,shipped,India Post,IN00010718,201301,Cold Brew 2-pack x2,440,synthetic
+DB10719,,TEST-CUST-0079,Aarav M,2026-08-28T13:39:00,shipped,Delhivery,DE00010719,400050,Instant Coffee x1,249,synthetic
+DB10720,,TEST-CUST-0019,Reyansh L,2026-12-05T09:15:00,returned,DTDC,DT00010720,600042,Cold Brew 2-pack x2,440,synthetic
+DB10721,,TEST-CUST-0054,Kabir N,2026-11-19T12:36:00,delivered,DTDC,DT00010721,400050,Instant Coffee x1,249,synthetic
+DB10722,,TEST-CUST-0074,Sara J,2026-09-08T16:48:00,delivered,BlueDart,BL00010722,302017,Cold Brew 6-pack x3,1620,synthetic
+DB10723,,TEST-CUST-0002,Aditi W,2026-12-01T12:46:00,delivered,Delhivery,DE00010723,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10724,,TEST-CUST-0064,Reyansh L,2026-08-22T16:04:00,shipped,BlueDart,BL00010724,600042,Instant Coffee x1,249,synthetic
+DB10725,,TEST-CUST-0039,Ishaan D,2026-11-15T11:08:00,delivered,BlueDart,BL00010725,560034,Beans 250g x2,798,synthetic
+DB10726,,TEST-CUST-0075,Aarav M,2026-08-16T12:36:00,delivered,BlueDart,BL00010726,411001,Instant Coffee x1,249,synthetic
+DB10727,,TEST-CUST-0078,Sara J,2026-08-29T09:37:00,delivered,India Post,IN00010727,600042,Cold Brew 6-pack x2,1080,synthetic
+DB10728,,TEST-CUST-0022,Sara J,2026-09-22T16:34:00,delivered,Delhivery,DE00010728,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10729,,TEST-CUST-0002,Aditi W,2026-08-20T14:50:00,packed,,,110017,Beans 250g x2,798,synthetic
+DB10730,,TEST-CUST-0030,Aarav M,2026-08-21T13:46:00,packed,,,400050,Instant Coffee x1,249,synthetic
+DB10731,,TEST-CUST-0059,Tara C,2026-08-31T09:12:00,shipped,Delhivery,DE00010731,201301,Brew Starter Kit x3,2697,synthetic
+DB10732,,TEST-CUST-0068,Aditi W,2026-10-03T11:57:00,shipped,India Post,IN00010732,600042,Instant Coffee x3,747,synthetic
+DB10733,,TEST-CUST-0005,Anaya P,2026-10-16T10:52:00,shipped,India Post,IN00010733,110017,Cold Brew 6-pack x1,540,synthetic
+DB10734,,TEST-CUST-0039,Ishaan D,2026-11-02T15:41:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10735,,TEST-CUST-0008,Ishaan D,2026-11-15T16:36:00,packed,,,201301,Cold Brew 6-pack x1,540,synthetic
+DB10736,,TEST-CUST-0045,Sara J,2026-12-07T18:38:00,returned,BlueDart,BL00010736,560034,Cold Brew 6-pack x1,540,synthetic
+DB10737,,TEST-CUST-0030,Aarav M,2026-08-26T18:24:00,packed,,,400050,Cold Brew 6-pack x1,540,synthetic
+DB10738,,TEST-CUST-0045,Sara J,2026-08-29T15:12:00,shipped,Delhivery,DE00010738,560034,Beans 250g x1,399,synthetic
+DB10739,,TEST-CUST-0018,Kabir N,2026-10-07T16:21:00,packed,,,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10740,,TEST-CUST-0029,Reyansh L,2026-11-16T11:52:00,returned,DTDC,DT00010740,302017,Cold Brew 6-pack x3,1620,synthetic
+DB10741,,TEST-CUST-0039,Ishaan D,2026-09-30T15:29:00,shipped,DTDC,DT00010741,560034,Instant Coffee x3,747,synthetic
+DB10742,,TEST-CUST-0059,Tara C,2026-08-01T12:09:00,returned,BlueDart,BL00010742,201301,Beans 250g x1,399,synthetic
+DB10743,,TEST-CUST-0048,Ishaan D,2026-11-15T16:27:00,delivered,DTDC,DT00010743,560034,Instant Coffee x1,249,synthetic
+DB10744,,TEST-CUST-0063,Tara C,2026-11-20T11:44:00,delivered,BlueDart,BL00010744,411001,Cold Brew 6-pack x2,1080,synthetic
+DB10745,,TEST-CUST-0038,Tara C,2026-11-06T09:30:00,packed,,,411001,Cold Brew 6-pack x1,540,synthetic
+DB10746,,TEST-CUST-0060,Myra G,2026-08-23T11:02:00,shipped,DTDC,DT00010746,110017,Brew Starter Kit x3,2697,synthetic
+DB10747,,TEST-CUST-0024,Aditi W,2026-11-27T10:53:00,delivered,BlueDart,BL00010747,400050,Brew Starter Kit x3,2697,synthetic
+DB10748,,TEST-CUST-0057,Myra G,2026-10-26T12:01:00,shipped,BlueDart,BL00010748,110017,Beans 250g x3,1197,synthetic
+DB10749,,TEST-CUST-0024,Aditi W,2026-09-28T16:18:00,delivered,BlueDart,BL00010749,400050,Brew Starter Kit x2,1798,synthetic
+DB10750,,TEST-CUST-0023,Aditi W,2026-09-17T15:31:00,delivered,Delhivery,DE00010750,700091,Cold Brew 2-pack x1,220,synthetic
+DB10751,,TEST-CUST-0069,Sara J,2026-12-13T15:03:00,packed,,,600042,Cold Brew 2-pack x2,440,synthetic
+DB10752,,TEST-CUST-0039,Ishaan D,2026-10-11T13:28:00,delivered,India Post,IN00010752,560034,Beans 250g x2,798,synthetic
+DB10753,,TEST-CUST-0024,Aditi W,2026-12-13T12:14:00,shipped,India Post,IN00010753,400050,Cold Brew 2-pack x2,440,synthetic
+DB10754,,TEST-CUST-0021,Aditi W,2026-09-04T15:23:00,shipped,India Post,IN00010754,201301,Beans 250g x3,1197,synthetic
+DB10755,,TEST-CUST-0007,Myra G,2026-09-17T17:26:00,delivered,Delhivery,DE00010755,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10756,,TEST-CUST-0069,Sara J,2026-09-18T18:11:00,delivered,DTDC,DT00010756,600042,Instant Coffee x1,249,synthetic
+DB10757,,TEST-CUST-0017,Tara C,2026-09-12T14:52:00,delivered,Delhivery,DE00010757,302017,Beans 250g x1,399,synthetic
+DB10758,,TEST-CUST-0078,Sara J,2026-10-18T10:13:00,delivered,BlueDart,BL00010758,600042,Brew Starter Kit x2,1798,synthetic
+DB10759,,TEST-CUST-0058,Vivaan B,2026-09-23T12:59:00,packed,,,500081,Brew Starter Kit x2,1798,synthetic
+DB10760,,TEST-CUST-0007,Myra G,2026-08-21T12:49:00,delivered,Delhivery,DE00010760,302017,Cold Brew 2-pack x3,660,synthetic
+DB10761,,TEST-CUST-0037,Sara J,2026-08-20T15:07:00,delivered,BlueDart,BL00010761,700091,Instant Coffee x2,498,synthetic
+DB10762,,TEST-CUST-0003,Myra G,2026-12-01T11:23:00,packed,,,600042,Brew Starter Kit x1,899,synthetic
+DB10763,,TEST-CUST-0036,Kabir N,2026-10-18T17:27:00,returned,DTDC,DT00010763,110017,Cold Brew 2-pack x1,220,synthetic
+DB10764,,TEST-CUST-0068,Aditi W,2026-09-14T14:21:00,shipped,Delhivery,DE00010764,600042,Beans 250g x1,399,synthetic
+DB10765,,TEST-CUST-0011,Diya S,2026-12-02T13:23:00,returned,DTDC,DT00010765,201301,Cold Brew 2-pack x1,220,synthetic
+DB10766,,TEST-CUST-0056,Tara C,2026-11-07T13:29:00,shipped,India Post,IN00010766,400050,Beans 250g x2,798,synthetic
+DB10767,,TEST-CUST-0003,Myra G,2026-10-27T10:18:00,delivered,DTDC,DT00010767,600042,Cold Brew 2-pack x1,220,synthetic
+DB10768,,TEST-CUST-0057,Myra G,2026-10-28T18:27:00,shipped,India Post,IN00010768,110017,Beans 250g x3,1197,synthetic
+DB10769,,TEST-CUST-0004,Arjun V,2026-11-03T12:49:00,delivered,India Post,IN00010769,500081,Instant Coffee x3,747,synthetic
+DB10770,,TEST-CUST-0056,Tara C,2026-11-27T09:50:00,delivered,BlueDart,BL00010770,400050,Brew Starter Kit x3,2697,synthetic
+DB10771,,TEST-CUST-0007,Myra G,2026-08-09T17:05:00,shipped,India Post,IN00010771,302017,Cold Brew 6-pack x3,1620,synthetic
+DB10772,,TEST-CUST-0042,Ishaan D,2026-08-21T17:30:00,packed,,,500081,Cold Brew 2-pack x3,660,synthetic
+DB10773,,TEST-CUST-0060,Myra G,2026-11-16T14:18:00,shipped,DTDC,DT00010773,110017,Cold Brew 6-pack x2,1080,synthetic
+DB10774,,TEST-CUST-0036,Kabir N,2026-09-20T09:37:00,packed,,,110017,Brew Starter Kit x3,2697,synthetic
+DB10775,,TEST-CUST-0031,Sara J,2026-10-08T09:53:00,delivered,BlueDart,BL00010775,500081,Cold Brew 2-pack x1,220,synthetic
+DB10776,,TEST-CUST-0063,Tara C,2026-08-04T11:24:00,packed,,,411001,Cold Brew 2-pack x2,440,synthetic
+DB10777,,TEST-CUST-0044,Sara J,2026-10-03T13:32:00,delivered,India Post,IN00010777,682030,Cold Brew 6-pack x1,540,synthetic
+DB10778,,TEST-CUST-0026,Aditi W,2026-12-02T11:43:00,packed,,,411001,Cold Brew 6-pack x2,1080,synthetic
+DB10779,,TEST-CUST-0076,Anaya P,2026-10-23T17:11:00,packed,,,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10780,,TEST-CUST-0023,Aditi W,2026-12-05T18:31:00,delivered,DTDC,DT00010780,700091,Cold Brew 6-pack x2,1080,synthetic
+DB10781,,TEST-CUST-0079,Aarav M,2026-10-06T17:13:00,delivered,DTDC,DT00010781,400050,Instant Coffee x1,249,synthetic
+DB10782,,TEST-CUST-0036,Kabir N,2026-10-16T17:56:00,shipped,BlueDart,BL00010782,110017,Cold Brew 2-pack x3,660,synthetic
+DB10783,,TEST-CUST-0036,Kabir N,2026-09-03T14:11:00,returned,Delhivery,DE00010783,110017,Cold Brew 2-pack x1,220,synthetic
+DB10784,,TEST-CUST-0021,Aditi W,2026-11-19T13:39:00,shipped,India Post,IN00010784,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10785,,TEST-CUST-0057,Myra G,2026-11-06T12:35:00,delivered,Delhivery,DE00010785,110017,Brew Starter Kit x3,2697,synthetic
+DB10786,,TEST-CUST-0026,Aditi W,2026-09-12T13:20:00,delivered,DTDC,DT00010786,411001,Brew Starter Kit x3,2697,synthetic
+DB10787,,TEST-CUST-0014,Vivaan B,2026-11-01T15:57:00,delivered,DTDC,DT00010787,400050,Instant Coffee x2,498,synthetic
+DB10788,,TEST-CUST-0014,Vivaan B,2026-09-13T17:26:00,delivered,India Post,IN00010788,400050,Brew Starter Kit x1,899,synthetic
+DB10789,,TEST-CUST-0054,Kabir N,2026-10-19T12:49:00,packed,,,400050,Instant Coffee x2,498,synthetic
+DB10790,,TEST-CUST-0068,Aditi W,2026-08-12T11:04:00,delivered,India Post,IN00010790,600042,Brew Starter Kit x1,899,synthetic
+DB10791,,TEST-CUST-0077,Myra G,2026-10-11T12:46:00,packed,,,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10792,,TEST-CUST-0042,Ishaan D,2026-08-28T15:59:00,delivered,India Post,IN00010792,500081,Cold Brew 6-pack x1,540,synthetic
+DB10793,,TEST-CUST-0004,Arjun V,2026-09-24T13:53:00,delivered,Delhivery,DE00010793,500081,Cold Brew 2-pack x3,660,synthetic
+DB10794,,TEST-CUST-0049,Sara J,2026-09-13T16:13:00,delivered,DTDC,DT00010794,600042,Cold Brew 2-pack x2,440,synthetic
+DB10795,,TEST-CUST-0044,Sara J,2026-08-26T16:01:00,delivered,DTDC,DT00010795,682030,Beans 250g x2,798,synthetic
+DB10796,,TEST-CUST-0057,Myra G,2026-09-16T18:42:00,shipped,BlueDart,BL00010796,110017,Cold Brew 6-pack x1,540,synthetic
+DB10797,,TEST-CUST-0055,Tara C,2026-08-21T09:49:00,packed,,,411001,Cold Brew 6-pack x2,1080,synthetic
+DB10798,,TEST-CUST-0044,Sara J,2026-09-29T11:09:00,delivered,BlueDart,BL00010798,682030,Brew Starter Kit x2,1798,synthetic
+DB10799,,TEST-CUST-0044,Sara J,2026-08-21T15:52:00,packed,,,682030,Beans 250g x1,399,synthetic
+DB10800,,TEST-CUST-0078,Sara J,2026-11-11T09:03:00,packed,,,600042,Beans 250g x2,798,synthetic
+DB10801,,TEST-CUST-0031,Sara J,2026-10-04T11:01:00,shipped,India Post,IN00010801,500081,Cold Brew 2-pack x2,440,synthetic
+DB10802,,TEST-CUST-0051,Ishaan D,2026-08-29T09:18:00,shipped,India Post,IN00010802,700091,Instant Coffee x1,249,synthetic
+DB10803,,TEST-CUST-0042,Ishaan D,2026-10-11T17:20:00,shipped,DTDC,DT00010803,500081,Instant Coffee x1,249,synthetic
+DB10804,,TEST-CUST-0032,Ishaan D,2026-08-28T13:41:00,packed,,,400050,Cold Brew 2-pack x2,440,synthetic
+DB10805,,TEST-CUST-0080,Myra G,2026-08-18T15:57:00,shipped,India Post,IN00010805,700091,Cold Brew 2-pack x1,220,synthetic
+DB10806,,TEST-CUST-0019,Reyansh L,2026-10-15T09:50:00,shipped,India Post,IN00010806,600042,Brew Starter Kit x2,1798,synthetic
+DB10807,,TEST-CUST-0023,Aditi W,2026-08-27T17:29:00,shipped,BlueDart,BL00010807,700091,Cold Brew 6-pack x1,540,synthetic
+DB10808,,TEST-CUST-0058,Vivaan B,2026-10-02T17:07:00,delivered,India Post,IN00010808,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10809,,TEST-CUST-0067,Kabir N,2026-09-01T10:59:00,delivered,India Post,IN00010809,682030,Cold Brew 6-pack x3,1620,synthetic
+DB10810,,TEST-CUST-0023,Aditi W,2026-12-05T12:28:00,returned,India Post,IN00010810,700091,Beans 250g x1,399,synthetic
+DB10811,,TEST-CUST-0061,Diya S,2026-09-12T10:25:00,packed,,,560034,Beans 250g x2,798,synthetic
+DB10812,,TEST-CUST-0072,Ishaan D,2026-08-08T15:13:00,delivered,BlueDart,BL00010812,500081,Brew Starter Kit x2,1798,synthetic
+DB10813,,TEST-CUST-0028,Myra G,2026-12-04T16:33:00,packed,,,411001,Beans 250g x2,798,synthetic
+DB10814,,TEST-CUST-0074,Sara J,2026-09-28T11:03:00,delivered,DTDC,DT00010814,302017,Brew Starter Kit x1,899,synthetic
+DB10815,,TEST-CUST-0067,Kabir N,2026-08-22T17:30:00,packed,,,682030,Brew Starter Kit x3,2697,synthetic
+DB10816,,TEST-CUST-0020,Vivaan B,2026-10-20T13:49:00,returned,India Post,IN00010816,411001,Brew Starter Kit x2,1798,synthetic
+DB10817,,TEST-CUST-0055,Tara C,2026-10-10T10:02:00,delivered,BlueDart,BL00010817,411001,Instant Coffee x3,747,synthetic
+DB10818,,TEST-CUST-0036,Kabir N,2026-10-10T14:22:00,delivered,India Post,IN00010818,110017,Cold Brew 6-pack x2,1080,synthetic
+DB10819,,TEST-CUST-0072,Ishaan D,2026-08-31T09:32:00,shipped,BlueDart,BL00010819,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10820,,TEST-CUST-0056,Tara C,2026-10-19T11:47:00,packed,,,400050,Brew Starter Kit x2,1798,synthetic
+DB10821,,TEST-CUST-0005,Anaya P,2026-08-18T12:39:00,delivered,BlueDart,BL00010821,110017,Brew Starter Kit x2,1798,synthetic
+DB10822,,TEST-CUST-0036,Kabir N,2026-08-09T12:13:00,returned,Delhivery,DE00010822,110017,Brew Starter Kit x3,2697,synthetic
+DB10823,,TEST-CUST-0048,Ishaan D,2026-11-04T14:45:00,delivered,India Post,IN00010823,560034,Brew Starter Kit x1,899,synthetic
+DB10824,,TEST-CUST-0066,Aarav M,2026-08-26T11:00:00,shipped,Delhivery,DE00010824,302017,Beans 250g x1,399,synthetic
+DB10825,,TEST-CUST-0043,Arjun V,2026-12-10T18:22:00,delivered,India Post,IN00010825,682030,Cold Brew 6-pack x2,1080,synthetic
+DB10826,,TEST-CUST-0057,Myra G,2026-08-12T09:03:00,delivered,BlueDart,BL00010826,110017,Cold Brew 2-pack x1,220,synthetic
+DB10827,,TEST-CUST-0046,Anaya P,2026-10-17T17:37:00,delivered,India Post,IN00010827,400050,Instant Coffee x3,747,synthetic
+DB10828,,TEST-CUST-0028,Myra G,2026-12-12T12:34:00,packed,,,411001,Instant Coffee x3,747,synthetic
+DB10829,,TEST-CUST-0020,Vivaan B,2026-11-27T09:39:00,delivered,Delhivery,DE00010829,411001,Cold Brew 6-pack x1,540,synthetic
+DB10830,,TEST-CUST-0045,Sara J,2026-08-20T15:02:00,delivered,Delhivery,DE00010830,560034,Cold Brew 6-pack x2,1080,synthetic
+DB10831,,TEST-CUST-0033,Ishaan D,2026-10-14T12:14:00,delivered,India Post,IN00010831,411001,Brew Starter Kit x2,1798,synthetic
+DB10832,,TEST-CUST-0032,Ishaan D,2026-10-11T14:23:00,delivered,Delhivery,DE00010832,400050,Instant Coffee x2,498,synthetic
+DB10833,,TEST-CUST-0023,Aditi W,2026-11-07T17:43:00,delivered,DTDC,DT00010833,700091,Cold Brew 6-pack x2,1080,synthetic
+DB10834,,TEST-CUST-0014,Vivaan B,2026-10-28T16:23:00,packed,,,400050,Instant Coffee x1,249,synthetic
+DB10835,,TEST-CUST-0056,Tara C,2026-11-24T15:46:00,delivered,Delhivery,DE00010835,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10836,,TEST-CUST-0067,Kabir N,2026-09-04T14:36:00,delivered,India Post,IN00010836,682030,Brew Starter Kit x2,1798,synthetic
+DB10837,,TEST-CUST-0075,Aarav M,2026-09-25T18:18:00,packed,,,411001,Beans 250g x1,399,synthetic
+DB10838,,TEST-CUST-0069,Sara J,2026-11-08T18:42:00,returned,DTDC,DT00010838,600042,Cold Brew 2-pack x1,220,synthetic
+DB10839,,TEST-CUST-0022,Sara J,2026-10-06T14:07:00,delivered,DTDC,DT00010839,201301,Cold Brew 6-pack x1,540,synthetic
+DB10840,,TEST-CUST-0022,Sara J,2026-11-25T15:18:00,shipped,BlueDart,BL00010840,201301,Cold Brew 6-pack x3,1620,synthetic
+DB10841,,TEST-CUST-0004,Arjun V,2026-10-29T17:59:00,delivered,DTDC,DT00010841,500081,Instant Coffee x3,747,synthetic
+DB10842,,TEST-CUST-0070,Reyansh L,2026-10-13T13:57:00,delivered,DTDC,DT00010842,600042,Brew Starter Kit x2,1798,synthetic
+DB10843,,TEST-CUST-0030,Aarav M,2026-11-16T10:52:00,shipped,BlueDart,BL00010843,400050,Instant Coffee x3,747,synthetic
+DB10844,,TEST-CUST-0053,Sara J,2026-11-27T10:54:00,delivered,DTDC,DT00010844,201301,Cold Brew 2-pack x2,440,synthetic
+DB10845,,TEST-CUST-0048,Ishaan D,2026-09-19T12:18:00,delivered,India Post,IN00010845,560034,Cold Brew 2-pack x2,440,synthetic
+DB10846,,TEST-CUST-0022,Sara J,2026-11-01T15:00:00,packed,,,201301,Beans 250g x3,1197,synthetic
+DB10847,,TEST-CUST-0073,Sara J,2026-08-26T16:10:00,delivered,BlueDart,BL00010847,600042,Brew Starter Kit x2,1798,synthetic
+DB10848,,TEST-CUST-0040,Myra G,2026-10-13T17:16:00,delivered,DTDC,DT00010848,400050,Instant Coffee x3,747,synthetic
+DB10849,,TEST-CUST-0064,Reyansh L,2026-08-25T16:55:00,delivered,India Post,IN00010849,600042,Instant Coffee x2,498,synthetic
+DB10850,,TEST-CUST-0034,Ishaan D,2026-08-30T09:27:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10851,,TEST-CUST-0013,Aditi W,2026-10-13T17:33:00,packed,,,682030,Cold Brew 6-pack x1,540,synthetic
+DB10852,,TEST-CUST-0063,Tara C,2026-09-25T10:33:00,delivered,BlueDart,BL00010852,411001,Instant Coffee x1,249,synthetic
+DB10853,,TEST-CUST-0060,Myra G,2026-08-13T16:22:00,delivered,India Post,IN00010853,110017,Cold Brew 2-pack x3,660,synthetic
+DB10854,,TEST-CUST-0017,Tara C,2026-09-29T11:24:00,shipped,India Post,IN00010854,302017,Beans 250g x2,798,synthetic
+DB10855,,TEST-CUST-0006,Myra G,2026-10-29T14:47:00,shipped,India Post,IN00010855,500081,Brew Starter Kit x3,2697,synthetic
+DB10856,,TEST-CUST-0068,Aditi W,2026-11-19T13:16:00,shipped,BlueDart,BL00010856,600042,Beans 250g x2,798,synthetic
+DB10857,,TEST-CUST-0042,Ishaan D,2026-12-02T18:45:00,shipped,Delhivery,DE00010857,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10858,,TEST-CUST-0078,Sara J,2026-08-22T13:20:00,delivered,India Post,IN00010858,600042,Beans 250g x2,798,synthetic
+DB10859,,TEST-CUST-0072,Ishaan D,2026-08-29T17:22:00,delivered,Delhivery,DE00010859,500081,Cold Brew 2-pack x3,660,synthetic
+DB10860,,TEST-CUST-0018,Kabir N,2026-09-07T12:47:00,returned,India Post,IN00010860,302017,Instant Coffee x3,747,synthetic
+DB10861,,TEST-CUST-0031,Sara J,2026-11-08T11:31:00,delivered,India Post,IN00010861,500081,Instant Coffee x2,498,synthetic
+DB10862,,TEST-CUST-0026,Aditi W,2026-11-08T17:50:00,packed,,,411001,Instant Coffee x3,747,synthetic
+DB10863,,TEST-CUST-0061,Diya S,2026-10-27T17:30:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10864,,TEST-CUST-0059,Tara C,2026-11-22T12:37:00,delivered,BlueDart,BL00010864,201301,Cold Brew 6-pack x2,1080,synthetic
+DB10865,,TEST-CUST-0002,Aditi W,2026-12-07T10:18:00,delivered,Delhivery,DE00010865,110017,Cold Brew 6-pack x3,1620,synthetic
+DB10866,,TEST-CUST-0053,Sara J,2026-09-05T13:51:00,returned,BlueDart,BL00010866,201301,Instant Coffee x2,498,synthetic
+DB10867,,TEST-CUST-0051,Ishaan D,2026-10-24T12:15:00,returned,Delhivery,DE00010867,700091,Cold Brew 6-pack x1,540,synthetic
+DB10868,,TEST-CUST-0045,Sara J,2026-10-28T14:32:00,delivered,Delhivery,DE00010868,560034,Instant Coffee x1,249,synthetic
+DB10869,,TEST-CUST-0056,Tara C,2026-11-27T09:55:00,delivered,BlueDart,BL00010869,400050,Beans 250g x2,798,synthetic
+DB10870,,TEST-CUST-0031,Sara J,2026-08-11T16:03:00,packed,,,500081,Cold Brew 2-pack x3,660,synthetic
+DB10871,,TEST-CUST-0071,Vivaan B,2026-08-28T09:00:00,delivered,India Post,IN00010871,201301,Instant Coffee x3,747,synthetic
+DB10872,,TEST-CUST-0037,Sara J,2026-11-12T18:09:00,delivered,BlueDart,BL00010872,700091,Cold Brew 6-pack x1,540,synthetic
+DB10873,,TEST-CUST-0035,Reyansh L,2026-08-11T16:41:00,packed,,,500081,Instant Coffee x1,249,synthetic
+DB10874,,TEST-CUST-0004,Arjun V,2026-11-07T18:10:00,packed,,,500081,Beans 250g x2,798,synthetic
+DB10875,,TEST-CUST-0061,Diya S,2026-11-10T13:55:00,delivered,BlueDart,BL00010875,560034,Cold Brew 2-pack x1,220,synthetic
+DB10876,,TEST-CUST-0004,Arjun V,2026-08-19T11:47:00,shipped,India Post,IN00010876,500081,Brew Starter Kit x1,899,synthetic
+DB10877,,TEST-CUST-0079,Aarav M,2026-12-05T17:35:00,delivered,DTDC,DT00010877,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10878,,TEST-CUST-0030,Aarav M,2026-12-13T18:42:00,delivered,Delhivery,DE00010878,400050,Cold Brew 6-pack x3,1620,synthetic
+DB10879,,TEST-CUST-0006,Myra G,2026-12-03T14:36:00,delivered,DTDC,DT00010879,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10880,,TEST-CUST-0068,Aditi W,2026-10-01T16:52:00,shipped,India Post,IN00010880,600042,Cold Brew 2-pack x3,660,synthetic
+DB10881,,TEST-CUST-0007,Myra G,2026-12-07T14:11:00,delivered,India Post,IN00010881,302017,Instant Coffee x2,498,synthetic
+DB10882,,TEST-CUST-0052,Vivaan B,2026-12-08T11:22:00,packed,,,201301,Beans 250g x3,1197,synthetic
+DB10883,,TEST-CUST-0056,Tara C,2026-09-19T12:54:00,delivered,DTDC,DT00010883,400050,Cold Brew 6-pack x2,1080,synthetic
+DB10884,,TEST-CUST-0058,Vivaan B,2026-09-16T14:36:00,delivered,BlueDart,BL00010884,500081,Instant Coffee x1,249,synthetic
+DB10885,,TEST-CUST-0001,Aditi W,2026-12-10T18:31:00,delivered,DTDC,DT00010885,600042,Cold Brew 6-pack x2,1080,synthetic
+DB10886,,TEST-CUST-0048,Ishaan D,2026-08-30T16:30:00,shipped,Delhivery,DE00010886,560034,Instant Coffee x2,498,synthetic
+DB10887,,TEST-CUST-0022,Sara J,2026-09-09T18:32:00,packed,,,201301,Cold Brew 2-pack x2,440,synthetic
+DB10888,,TEST-CUST-0063,Tara C,2026-09-07T10:29:00,delivered,Delhivery,DE00010888,411001,Beans 250g x2,798,synthetic
+DB10889,,TEST-CUST-0039,Ishaan D,2026-10-19T13:49:00,packed,,,560034,Cold Brew 6-pack x3,1620,synthetic
+DB10890,,TEST-CUST-0015,Arjun V,2026-09-07T15:09:00,delivered,BlueDart,BL00010890,302017,Instant Coffee x2,498,synthetic
+DB10891,,TEST-CUST-0036,Kabir N,2026-10-16T13:04:00,shipped,DTDC,DT00010891,110017,Cold Brew 2-pack x2,440,synthetic
+DB10892,,TEST-CUST-0027,Myra G,2026-09-15T10:19:00,delivered,BlueDart,BL00010892,411001,Beans 250g x2,798,synthetic
+DB10893,,TEST-CUST-0006,Myra G,2026-08-01T12:54:00,delivered,BlueDart,BL00010893,500081,Beans 250g x2,798,synthetic
+DB10894,,TEST-CUST-0001,Aditi W,2026-10-31T11:30:00,delivered,BlueDart,BL00010894,600042,Beans 250g x1,399,synthetic
+DB10895,,TEST-CUST-0010,Vivaan B,2026-11-23T17:48:00,shipped,India Post,IN00010895,400050,Brew Starter Kit x1,899,synthetic
+DB10896,,TEST-CUST-0059,Tara C,2026-11-11T17:21:00,packed,,,201301,Instant Coffee x1,249,synthetic
+DB10897,,TEST-CUST-0045,Sara J,2026-11-19T10:49:00,packed,,,560034,Brew Starter Kit x3,2697,synthetic
+DB10898,,TEST-CUST-0073,Sara J,2026-09-25T10:18:00,returned,DTDC,DT00010898,600042,Brew Starter Kit x2,1798,synthetic
+DB10899,,TEST-CUST-0041,Kabir N,2026-11-03T15:26:00,delivered,Delhivery,DE00010899,700091,Cold Brew 2-pack x3,660,synthetic
+DB10900,,TEST-CUST-0028,Myra G,2026-08-08T17:42:00,delivered,India Post,IN00010900,411001,Beans 250g x3,1197,synthetic
+DB10901,,TEST-CUST-0032,Ishaan D,2026-10-15T18:50:00,packed,,,400050,Cold Brew 6-pack x1,540,synthetic
+DB10902,,TEST-CUST-0055,Tara C,2026-12-10T15:51:00,shipped,BlueDart,BL00010902,411001,Cold Brew 2-pack x1,220,synthetic
+DB10903,,TEST-CUST-0022,Sara J,2026-08-07T11:17:00,shipped,BlueDart,BL00010903,201301,Beans 250g x3,1197,synthetic
+DB10904,,TEST-CUST-0075,Aarav M,2026-12-04T15:51:00,shipped,Delhivery,DE00010904,411001,Cold Brew 2-pack x3,660,synthetic
+DB10905,,TEST-CUST-0027,Myra G,2026-11-16T14:04:00,shipped,India Post,IN00010905,411001,Brew Starter Kit x3,2697,synthetic
+DB10906,,TEST-CUST-0070,Reyansh L,2026-10-14T10:25:00,delivered,India Post,IN00010906,600042,Beans 250g x2,798,synthetic
+DB10907,,TEST-CUST-0045,Sara J,2026-10-07T18:21:00,delivered,India Post,IN00010907,560034,Instant Coffee x3,747,synthetic
+DB10908,,TEST-CUST-0057,Myra G,2026-08-17T17:46:00,delivered,Delhivery,DE00010908,110017,Beans 250g x3,1197,synthetic
+DB10909,,TEST-CUST-0048,Ishaan D,2026-09-21T13:09:00,delivered,Delhivery,DE00010909,560034,Instant Coffee x1,249,synthetic
+DB10910,,TEST-CUST-0071,Vivaan B,2026-12-01T17:31:00,delivered,India Post,IN00010910,201301,Beans 250g x2,798,synthetic
+DB10911,,TEST-CUST-0042,Ishaan D,2026-11-25T13:48:00,packed,,,500081,Cold Brew 6-pack x3,1620,synthetic
+DB10912,,TEST-CUST-0072,Ishaan D,2026-11-10T10:54:00,shipped,Delhivery,DE00010912,500081,Cold Brew 2-pack x3,660,synthetic
+DB10913,,TEST-CUST-0022,Sara J,2026-09-10T14:27:00,delivered,Delhivery,DE00010913,201301,Instant Coffee x1,249,synthetic
+DB10914,,TEST-CUST-0071,Vivaan B,2026-10-30T13:30:00,shipped,India Post,IN00010914,201301,Cold Brew 2-pack x3,660,synthetic
+DB10915,,TEST-CUST-0024,Aditi W,2026-12-09T14:11:00,shipped,DTDC,DT00010915,400050,Instant Coffee x1,249,synthetic
+DB10916,,TEST-CUST-0077,Myra G,2026-11-19T13:29:00,shipped,India Post,IN00010916,302017,Cold Brew 6-pack x2,1080,synthetic
+DB10917,,TEST-CUST-0021,Aditi W,2026-08-21T14:22:00,delivered,India Post,IN00010917,201301,Brew Starter Kit x1,899,synthetic
+DB10918,,TEST-CUST-0045,Sara J,2026-08-06T10:06:00,delivered,Delhivery,DE00010918,560034,Instant Coffee x1,249,synthetic
+DB10919,,TEST-CUST-0001,Aditi W,2026-09-15T11:24:00,delivered,Delhivery,DE00010919,600042,Beans 250g x2,798,synthetic
+DB10920,,TEST-CUST-0011,Diya S,2026-11-21T11:28:00,returned,BlueDart,BL00010920,201301,Cold Brew 6-pack x1,540,synthetic
+DB10921,,TEST-CUST-0044,Sara J,2026-09-11T10:22:00,delivered,BlueDart,BL00010921,682030,Cold Brew 2-pack x1,220,synthetic
+DB10922,,TEST-CUST-0064,Reyansh L,2026-11-28T18:21:00,delivered,Delhivery,DE00010922,600042,Cold Brew 6-pack x1,540,synthetic
+DB10923,,TEST-CUST-0054,Kabir N,2026-11-22T12:35:00,delivered,India Post,IN00010923,400050,Cold Brew 2-pack x2,440,synthetic
+DB10924,,TEST-CUST-0001,Aditi W,2026-10-04T17:41:00,packed,,,600042,Instant Coffee x1,249,synthetic
+DB10925,,TEST-CUST-0074,Sara J,2026-10-03T13:35:00,delivered,DTDC,DT00010925,302017,Cold Brew 6-pack x1,540,synthetic
+DB10926,,TEST-CUST-0012,Myra G,2026-08-09T09:53:00,returned,Delhivery,DE00010926,560034,Cold Brew 2-pack x3,660,synthetic
+DB10927,,TEST-CUST-0061,Diya S,2026-11-30T17:44:00,packed,,,560034,Instant Coffee x1,249,synthetic
+DB10928,,TEST-CUST-0080,Myra G,2026-10-27T15:54:00,packed,,,700091,Brew Starter Kit x3,2697,synthetic
+DB10929,,TEST-CUST-0062,Aditi W,2026-11-24T12:24:00,packed,,,201301,Cold Brew 2-pack x3,660,synthetic
+DB10930,,TEST-CUST-0035,Reyansh L,2026-09-20T11:05:00,packed,,,500081,Cold Brew 2-pack x3,660,synthetic
+DB10931,,TEST-CUST-0064,Reyansh L,2026-10-08T09:29:00,delivered,DTDC,DT00010931,600042,Instant Coffee x2,498,synthetic
+DB10932,,TEST-CUST-0008,Ishaan D,2026-09-03T14:36:00,returned,Delhivery,DE00010932,201301,Cold Brew 6-pack x3,1620,synthetic
+DB10933,,TEST-CUST-0033,Ishaan D,2026-10-11T13:59:00,returned,Delhivery,DE00010933,411001,Beans 250g x2,798,synthetic
+DB10934,,TEST-CUST-0063,Tara C,2026-10-18T13:46:00,packed,,,411001,Instant Coffee x3,747,synthetic
+DB10935,,TEST-CUST-0009,Vivaan B,2026-10-05T18:31:00,delivered,BlueDart,BL00010935,700091,Cold Brew 2-pack x2,440,synthetic
+DB10936,,TEST-CUST-0023,Aditi W,2026-10-24T17:12:00,packed,,,700091,Cold Brew 6-pack x1,540,synthetic
+DB10937,,TEST-CUST-0066,Aarav M,2026-10-26T17:49:00,delivered,Delhivery,DE00010937,302017,Instant Coffee x1,249,synthetic
+DB10938,,TEST-CUST-0065,Aarav M,2026-08-09T14:48:00,delivered,Delhivery,DE00010938,700091,Beans 250g x3,1197,synthetic
+DB10939,,TEST-CUST-0026,Aditi W,2026-08-25T18:20:00,delivered,BlueDart,BL00010939,411001,Brew Starter Kit x1,899,synthetic
+DB10940,,TEST-CUST-0057,Myra G,2026-11-24T12:10:00,delivered,India Post,IN00010940,110017,Brew Starter Kit x3,2697,synthetic
+DB10941,,TEST-CUST-0015,Arjun V,2026-08-15T14:12:00,delivered,Delhivery,DE00010941,302017,Instant Coffee x2,498,synthetic
+DB10942,,TEST-CUST-0031,Sara J,2026-11-21T15:22:00,delivered,India Post,IN00010942,500081,Cold Brew 6-pack x2,1080,synthetic
+DB10943,,TEST-CUST-0023,Aditi W,2026-10-13T12:38:00,shipped,Delhivery,DE00010943,700091,Brew Starter Kit x3,2697,synthetic
+DB10944,,TEST-CUST-0026,Aditi W,2026-10-07T09:39:00,delivered,DTDC,DT00010944,411001,Instant Coffee x1,249,synthetic
+DB10945,,TEST-CUST-0057,Myra G,2026-12-08T13:23:00,delivered,BlueDart,BL00010945,110017,Brew Starter Kit x3,2697,synthetic
+DB10946,,TEST-CUST-0074,Sara J,2026-10-20T10:36:00,packed,,,302017,Beans 250g x1,399,synthetic
+DB10947,,TEST-CUST-0076,Anaya P,2026-08-28T18:14:00,delivered,Delhivery,DE00010947,500081,Cold Brew 2-pack x1,220,synthetic
+DB10948,,TEST-CUST-0080,Myra G,2026-12-07T10:03:00,delivered,DTDC,DT00010948,700091,Instant Coffee x1,249,synthetic
+DB10949,,TEST-CUST-0039,Ishaan D,2026-11-23T12:11:00,shipped,BlueDart,BL00010949,560034,Beans 250g x2,798,synthetic
+DB10950,,TEST-CUST-0030,Aarav M,2026-11-06T12:04:00,packed,,,400050,Cold Brew 6-pack x3,1620,synthetic
+DB10951,,TEST-CUST-0063,Tara C,2026-11-18T17:57:00,delivered,Delhivery,DE00010951,411001,Brew Starter Kit x1,899,synthetic
+DB10952,,TEST-CUST-0054,Kabir N,2026-09-28T09:20:00,shipped,BlueDart,BL00010952,400050,Cold Brew 2-pack x2,440,synthetic
+DB10953,,TEST-CUST-0062,Aditi W,2026-11-03T11:52:00,delivered,Delhivery,DE00010953,201301,Cold Brew 2-pack x1,220,synthetic
+DB10954,,TEST-CUST-0047,Vivaan B,2026-10-13T11:16:00,packed,,,700091,Cold Brew 2-pack x2,440,synthetic
+DB10955,,TEST-CUST-0045,Sara J,2026-09-07T09:22:00,shipped,Delhivery,DE00010955,560034,Beans 250g x3,1197,synthetic
+DB10956,,TEST-CUST-0015,Arjun V,2026-11-18T11:44:00,delivered,BlueDart,BL00010956,302017,Beans 250g x1,399,synthetic
+DB10957,,TEST-CUST-0042,Ishaan D,2026-11-01T09:10:00,shipped,BlueDart,BL00010957,500081,Beans 250g x1,399,synthetic
+DB10958,,TEST-CUST-0059,Tara C,2026-10-08T14:16:00,packed,,,201301,Instant Coffee x2,498,synthetic
+DB10959,,TEST-CUST-0066,Aarav M,2026-10-12T17:01:00,delivered,India Post,IN00010959,302017,Instant Coffee x1,249,synthetic
+DB10960,,TEST-CUST-0059,Tara C,2026-10-20T15:05:00,shipped,Delhivery,DE00010960,201301,Cold Brew 6-pack x1,540,synthetic
+DB10961,,TEST-CUST-0030,Aarav M,2026-12-06T14:06:00,packed,,,400050,Beans 250g x2,798,synthetic
+DB10962,,TEST-CUST-0072,Ishaan D,2026-08-08T17:06:00,delivered,BlueDart,BL00010962,500081,Instant Coffee x2,498,synthetic
+DB10963,,TEST-CUST-0023,Aditi W,2026-11-12T16:18:00,delivered,Delhivery,DE00010963,700091,Beans 250g x2,798,synthetic
+DB10964,,TEST-CUST-0030,Aarav M,2026-09-07T12:51:00,packed,,,400050,Cold Brew 2-pack x3,660,synthetic
+DB10965,,TEST-CUST-0061,Diya S,2026-10-25T18:57:00,delivered,Delhivery,DE00010965,560034,Beans 250g x1,399,synthetic
+DB10966,,TEST-CUST-0069,Sara J,2026-08-26T13:30:00,packed,,,600042,Cold Brew 6-pack x3,1620,synthetic
+DB10967,,TEST-CUST-0003,Myra G,2026-10-01T13:21:00,delivered,Delhivery,DE00010967,600042,Cold Brew 2-pack x3,660,synthetic
+DB10968,,TEST-CUST-0025,Aditi W,2026-08-06T13:26:00,shipped,DTDC,DT00010968,682030,Instant Coffee x3,747,synthetic
+DB10969,,TEST-CUST-0012,Myra G,2026-10-07T09:02:00,packed,,,560034,Beans 250g x1,399,synthetic
+DB10970,,TEST-CUST-0053,Sara J,2026-10-24T17:31:00,packed,,,201301,Beans 250g x2,798,synthetic
+DB10971,,TEST-CUST-0076,Anaya P,2026-11-23T10:07:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB10972,,TEST-CUST-0037,Sara J,2026-08-25T16:48:00,packed,,,700091,Cold Brew 6-pack x2,1080,synthetic
+DB10973,,TEST-CUST-0060,Myra G,2026-08-28T18:19:00,delivered,BlueDart,BL00010973,110017,Cold Brew 6-pack x1,540,synthetic
+DB10974,,TEST-CUST-0066,Aarav M,2026-10-14T17:33:00,packed,,,302017,Brew Starter Kit x2,1798,synthetic
+DB10975,,TEST-CUST-0029,Reyansh L,2026-09-13T10:27:00,returned,India Post,IN00010975,302017,Instant Coffee x3,747,synthetic
+DB10976,,TEST-CUST-0024,Aditi W,2026-09-03T13:05:00,shipped,BlueDart,BL00010976,400050,Cold Brew 2-pack x3,660,synthetic
+DB10977,,TEST-CUST-0074,Sara J,2026-10-06T13:15:00,delivered,India Post,IN00010977,302017,Cold Brew 2-pack x2,440,synthetic
+DB10978,,TEST-CUST-0063,Tara C,2026-08-18T11:29:00,shipped,India Post,IN00010978,411001,Cold Brew 6-pack x3,1620,synthetic
+DB10979,,TEST-CUST-0011,Diya S,2026-09-24T10:48:00,delivered,Delhivery,DE00010979,201301,Brew Starter Kit x2,1798,synthetic
+DB10980,,TEST-CUST-0054,Kabir N,2026-10-18T14:01:00,delivered,India Post,IN00010980,400050,Instant Coffee x3,747,synthetic
+DB10981,,TEST-CUST-0017,Tara C,2026-10-16T17:02:00,packed,,,302017,Beans 250g x1,399,synthetic
+DB10982,,TEST-CUST-0056,Tara C,2026-10-10T10:32:00,shipped,India Post,IN00010982,400050,Cold Brew 2-pack x1,220,synthetic
+DB10983,,TEST-CUST-0014,Vivaan B,2026-08-18T16:40:00,delivered,India Post,IN00010983,400050,Cold Brew 2-pack x1,220,synthetic
+DB10984,,TEST-CUST-0056,Tara C,2026-10-24T15:04:00,delivered,BlueDart,BL00010984,400050,Beans 250g x1,399,synthetic
+DB10985,,TEST-CUST-0059,Tara C,2026-09-17T14:19:00,shipped,DTDC,DT00010985,201301,Cold Brew 2-pack x2,440,synthetic
+DB10986,,TEST-CUST-0023,Aditi W,2026-09-29T09:11:00,packed,,,700091,Cold Brew 2-pack x1,220,synthetic
+DB10987,,TEST-CUST-0050,Aarav M,2026-08-28T09:11:00,delivered,India Post,IN00010987,600042,Cold Brew 6-pack x2,1080,synthetic
+DB10988,,TEST-CUST-0069,Sara J,2026-10-01T10:16:00,delivered,Delhivery,DE00010988,600042,Cold Brew 2-pack x3,660,synthetic
+DB10989,,TEST-CUST-0080,Myra G,2026-10-03T17:47:00,shipped,DTDC,DT00010989,700091,Brew Starter Kit x3,2697,synthetic
+DB10990,,TEST-CUST-0069,Sara J,2026-09-27T10:44:00,shipped,India Post,IN00010990,600042,Beans 250g x3,1197,synthetic
+DB10991,,TEST-CUST-0075,Aarav M,2026-12-02T15:34:00,shipped,India Post,IN00010991,411001,Instant Coffee x1,249,synthetic
+DB10992,,TEST-CUST-0015,Arjun V,2026-09-29T11:29:00,returned,BlueDart,BL00010992,302017,Beans 250g x2,798,synthetic
+DB10993,,TEST-CUST-0043,Arjun V,2026-10-25T10:25:00,shipped,DTDC,DT00010993,682030,Instant Coffee x2,498,synthetic
+DB10994,,TEST-CUST-0015,Arjun V,2026-10-26T12:20:00,delivered,DTDC,DT00010994,302017,Beans 250g x1,399,synthetic
+DB10995,,TEST-CUST-0036,Kabir N,2026-11-27T09:49:00,shipped,Delhivery,DE00010995,110017,Brew Starter Kit x1,899,synthetic
+DB10996,,TEST-CUST-0047,Vivaan B,2026-08-26T16:19:00,packed,,,700091,Instant Coffee x2,498,synthetic
+DB10997,,TEST-CUST-0006,Myra G,2026-11-30T10:28:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB10998,,TEST-CUST-0064,Reyansh L,2026-09-08T14:53:00,packed,,,600042,Beans 250g x3,1197,synthetic
+DB10999,,TEST-CUST-0057,Myra G,2026-09-24T09:02:00,delivered,DTDC,DT00010999,110017,Brew Starter Kit x1,899,synthetic
+DB11000,,TEST-CUST-0004,Arjun V,2026-08-10T11:27:00,delivered,Delhivery,DE00011000,500081,Beans 250g x3,1197,synthetic
+DB11001,,TEST-CUST-0002,Aditi W,2026-08-29T15:18:00,delivered,Delhivery,DE00011001,110017,Cold Brew 6-pack x1,540,synthetic
+DB11002,,TEST-CUST-0016,Diya S,2026-09-24T18:56:00,delivered,Delhivery,DE00011002,500081,Beans 250g x1,399,synthetic
+DB11003,,TEST-CUST-0076,Anaya P,2026-11-25T13:55:00,packed,,,500081,Cold Brew 2-pack x2,440,synthetic
+DB11004,,TEST-CUST-0027,Myra G,2026-11-16T10:30:00,packed,,,411001,Beans 250g x2,798,synthetic
+DB11005,,TEST-CUST-0006,Myra G,2026-08-29T14:14:00,packed,,,500081,Cold Brew 2-pack x1,220,synthetic
+DB11006,,TEST-CUST-0018,Kabir N,2026-09-16T13:53:00,packed,,,302017,Instant Coffee x1,249,synthetic
+DB11007,,TEST-CUST-0076,Anaya P,2026-11-07T15:01:00,packed,,,500081,Beans 250g x2,798,synthetic
+DB11008,,TEST-CUST-0019,Reyansh L,2026-11-04T14:02:00,delivered,BlueDart,BL00011008,600042,Instant Coffee x3,747,synthetic
+DB11009,,TEST-CUST-0071,Vivaan B,2026-08-24T12:51:00,packed,,,201301,Beans 250g x1,399,synthetic
+DB11010,,TEST-CUST-0040,Myra G,2026-12-01T10:20:00,delivered,BlueDart,BL00011010,400050,Brew Starter Kit x1,899,synthetic
+DB11011,,TEST-CUST-0006,Myra G,2026-08-08T12:21:00,delivered,India Post,IN00011011,500081,Beans 250g x3,1197,synthetic
+DB11012,,TEST-CUST-0008,Ishaan D,2026-11-29T10:39:00,shipped,Delhivery,DE00011012,201301,Cold Brew 2-pack x3,660,synthetic
+DB11013,,TEST-CUST-0068,Aditi W,2026-10-06T16:45:00,shipped,Delhivery,DE00011013,600042,Beans 250g x3,1197,synthetic
+DB11014,,TEST-CUST-0057,Myra G,2026-12-10T13:13:00,shipped,India Post,IN00011014,110017,Cold Brew 2-pack x1,220,synthetic
+DB11015,,TEST-CUST-0025,Aditi W,2026-09-13T14:59:00,delivered,Delhivery,DE00011015,682030,Instant Coffee x2,498,synthetic
+DB11016,,TEST-CUST-0056,Tara C,2026-11-05T15:13:00,shipped,Delhivery,DE00011016,400050,Cold Brew 6-pack x2,1080,synthetic
+DB11017,,TEST-CUST-0060,Myra G,2026-09-17T16:54:00,delivered,Delhivery,DE00011017,110017,Cold Brew 6-pack x1,540,synthetic
+DB11018,,TEST-CUST-0063,Tara C,2026-11-13T12:55:00,delivered,India Post,IN00011018,411001,Brew Starter Kit x1,899,synthetic
+DB11019,,TEST-CUST-0053,Sara J,2026-08-05T18:46:00,packed,,,201301,Brew Starter Kit x2,1798,synthetic
+DB11020,,TEST-CUST-0050,Aarav M,2026-10-07T10:54:00,shipped,Delhivery,DE00011020,600042,Beans 250g x3,1197,synthetic
+DB11021,,TEST-CUST-0075,Aarav M,2026-11-05T15:15:00,shipped,DTDC,DT00011021,411001,Brew Starter Kit x2,1798,synthetic
+DB11022,,TEST-CUST-0043,Arjun V,2026-08-24T11:20:00,packed,,,682030,Cold Brew 2-pack x1,220,synthetic
+DB11023,,TEST-CUST-0073,Sara J,2026-12-03T10:16:00,shipped,DTDC,DT00011023,600042,Instant Coffee x2,498,synthetic
+DB11024,,TEST-CUST-0059,Tara C,2026-12-05T11:42:00,returned,India Post,IN00011024,201301,Beans 250g x1,399,synthetic
+DB11025,,TEST-CUST-0059,Tara C,2026-11-04T10:07:00,shipped,DTDC,DT00011025,201301,Cold Brew 6-pack x3,1620,synthetic
+DB11026,,TEST-CUST-0006,Myra G,2026-11-03T12:43:00,delivered,BlueDart,BL00011026,500081,Beans 250g x1,399,synthetic
+DB11027,,TEST-CUST-0006,Myra G,2026-09-25T10:54:00,delivered,Delhivery,DE00011027,500081,Instant Coffee x2,498,synthetic
+DB11028,,TEST-CUST-0023,Aditi W,2026-08-26T18:01:00,delivered,Delhivery,DE00011028,700091,Instant Coffee x1,249,synthetic
+DB11029,,TEST-CUST-0057,Myra G,2026-09-22T16:28:00,returned,BlueDart,BL00011029,110017,Cold Brew 2-pack x3,660,synthetic
+DB11030,,TEST-CUST-0038,Tara C,2026-10-30T12:24:00,delivered,DTDC,DT00011030,411001,Instant Coffee x1,249,synthetic
+DB11031,,TEST-CUST-0039,Ishaan D,2026-09-24T16:15:00,delivered,BlueDart,BL00011031,560034,Cold Brew 2-pack x3,660,synthetic
+DB11032,,TEST-CUST-0006,Myra G,2026-09-02T15:16:00,returned,DTDC,DT00011032,500081,Cold Brew 6-pack x2,1080,synthetic
+DB11033,,TEST-CUST-0035,Reyansh L,2026-11-08T09:26:00,packed,,,500081,Cold Brew 6-pack x2,1080,synthetic
+DB11034,,TEST-CUST-0007,Myra G,2026-12-06T16:08:00,delivered,DTDC,DT00011034,302017,Cold Brew 2-pack x2,440,synthetic
+DB11035,,TEST-CUST-0002,Aditi W,2026-11-23T17:18:00,shipped,BlueDart,BL00011035,110017,Beans 250g x3,1197,synthetic
+DB11036,,TEST-CUST-0080,Myra G,2026-08-04T09:16:00,delivered,BlueDart,BL00011036,700091,Instant Coffee x2,498,synthetic
+DB11037,,TEST-CUST-0017,Tara C,2026-10-03T11:48:00,packed,,,302017,Instant Coffee x3,747,synthetic
+DB11038,,TEST-CUST-0010,Vivaan B,2026-08-20T16:58:00,shipped,Delhivery,DE00011038,400050,Brew Starter Kit x3,2697,synthetic
+DB11039,,TEST-CUST-0043,Arjun V,2026-11-26T15:48:00,delivered,Delhivery,DE00011039,682030,Brew Starter Kit x2,1798,synthetic
+DB11040,,TEST-CUST-0031,Sara J,2026-08-30T10:48:00,returned,India Post,IN00011040,500081,Instant Coffee x2,498,synthetic
+DB11041,,TEST-CUST-0066,Aarav M,2026-11-01T10:22:00,shipped,BlueDart,BL00011041,302017,Brew Starter Kit x2,1798,synthetic
+DB11042,,TEST-CUST-0011,Diya S,2026-10-13T10:32:00,delivered,Delhivery,DE00011042,201301,Cold Brew 6-pack x1,540,synthetic
+DB11043,,TEST-CUST-0048,Ishaan D,2026-10-21T10:05:00,packed,,,560034,Cold Brew 6-pack x1,540,synthetic
+DB11044,,TEST-CUST-0056,Tara C,2026-12-09T14:43:00,delivered,DTDC,DT00011044,400050,Beans 250g x2,798,synthetic
+DB11045,,TEST-CUST-0026,Aditi W,2026-10-10T09:46:00,delivered,Delhivery,DE00011045,411001,Cold Brew 2-pack x2,440,synthetic
+DB11046,,TEST-CUST-0066,Aarav M,2026-11-07T13:34:00,delivered,Delhivery,DE00011046,302017,Beans 250g x3,1197,synthetic
+DB11047,,TEST-CUST-0061,Diya S,2026-09-12T13:19:00,delivered,India Post,IN00011047,560034,Beans 250g x3,1197,synthetic
+DB11048,,TEST-CUST-0076,Anaya P,2026-09-06T14:34:00,shipped,DTDC,DT00011048,500081,Instant Coffee x3,747,synthetic
+DB11049,,TEST-CUST-0029,Reyansh L,2026-09-08T12:38:00,returned,BlueDart,BL00011049,302017,Beans 250g x2,798,synthetic
+DB11050,,TEST-CUST-0077,Myra G,2026-09-29T10:07:00,returned,BlueDart,BL00011050,302017,Instant Coffee x3,747,synthetic
+DB11051,,TEST-CUST-0068,Aditi W,2026-09-19T17:47:00,packed,,,600042,Cold Brew 6-pack x1,540,synthetic
+DB11052,,TEST-CUST-0069,Sara J,2026-10-04T16:45:00,packed,,,600042,Brew Starter Kit x1,899,synthetic
+DB11053,,TEST-CUST-0070,Reyansh L,2026-08-18T15:19:00,shipped,Delhivery,DE00011053,600042,Beans 250g x2,798,synthetic
+DB11054,,TEST-CUST-0072,Ishaan D,2026-09-01T11:35:00,returned,BlueDart,BL00011054,500081,Cold Brew 2-pack x2,440,synthetic
+DB11055,,TEST-CUST-0060,Myra G,2026-11-08T15:52:00,shipped,DTDC,DT00011055,110017,Beans 250g x3,1197,synthetic
+DB11056,,TEST-CUST-0054,Kabir N,2026-12-11T12:06:00,packed,,,400050,Brew Starter Kit x3,2697,synthetic
+DB11057,,TEST-CUST-0011,Diya S,2026-11-17T13:38:00,packed,,,201301,Cold Brew 2-pack x1,220,synthetic
+DB11058,,TEST-CUST-0076,Anaya P,2026-08-20T13:56:00,delivered,Delhivery,DE00011058,500081,Instant Coffee x1,249,synthetic
+DB11059,,TEST-CUST-0039,Ishaan D,2026-09-12T15:50:00,packed,,,560034,Cold Brew 6-pack x1,540,synthetic
+DB11060,,TEST-CUST-0007,Myra G,2026-12-03T09:39:00,returned,India Post,IN00011060,302017,Beans 250g x3,1197,synthetic
+DB11061,,TEST-CUST-0035,Reyansh L,2026-11-09T15:46:00,packed,,,500081,Instant Coffee x3,747,synthetic
+DB11062,,TEST-CUST-0074,Sara J,2026-08-15T15:01:00,delivered,India Post,IN00011062,302017,Instant Coffee x3,747,synthetic
+DB11063,,TEST-CUST-0056,Tara C,2026-08-27T15:14:00,packed,,,400050,Beans 250g x2,798,synthetic
+DB11064,,TEST-CUST-0059,Tara C,2026-08-07T11:59:00,shipped,Delhivery,DE00011064,201301,Beans 250g x3,1197,synthetic
+DB11065,,TEST-CUST-0002,Aditi W,2026-12-12T18:49:00,delivered,India Post,IN00011065,110017,Cold Brew 2-pack x3,660,synthetic
+DB11066,,TEST-CUST-0009,Vivaan B,2026-11-04T18:36:00,packed,,,700091,Beans 250g x1,399,synthetic
+DB11067,,TEST-CUST-0014,Vivaan B,2026-10-01T17:29:00,returned,Delhivery,DE00011067,400050,Instant Coffee x2,498,synthetic
+DB11068,,TEST-CUST-0030,Aarav M,2026-09-16T18:48:00,shipped,BlueDart,BL00011068,400050,Cold Brew 2-pack x3,660,synthetic
+DB11069,,TEST-CUST-0059,Tara C,2026-08-07T15:28:00,packed,,,201301,Instant Coffee x2,498,synthetic
+DB11070,,TEST-CUST-0009,Vivaan B,2026-08-03T12:57:00,returned,Delhivery,DE00011070,700091,Beans 250g x1,399,synthetic
+DB11071,,TEST-CUST-0046,Anaya P,2026-12-11T11:19:00,delivered,India Post,IN00011071,400050,Beans 250g x3,1197,synthetic
+DB11072,,TEST-CUST-0020,Vivaan B,2026-08-07T10:54:00,delivered,DTDC,DT00011072,411001,Instant Coffee x3,747,synthetic
+DB11073,,TEST-CUST-0060,Myra G,2026-11-05T18:58:00,returned,DTDC,DT00011073,110017,Instant Coffee x1,249,synthetic
+DB11074,,TEST-CUST-0046,Anaya P,2026-08-19T11:02:00,delivered,BlueDart,BL00011074,400050,Beans 250g x1,399,synthetic
+DB11075,,TEST-CUST-0015,Arjun V,2026-10-30T11:58:00,shipped,DTDC,DT00011075,302017,Brew Starter Kit x2,1798,synthetic
+DB11076,,TEST-CUST-0070,Reyansh L,2026-10-14T13:43:00,packed,,,600042,Beans 250g x2,798,synthetic
+DB11077,,TEST-CUST-0042,Ishaan D,2026-10-21T13:01:00,shipped,Delhivery,DE00011077,500081,Cold Brew 6-pack x1,540,synthetic
+DB11078,,TEST-CUST-0025,Aditi W,2026-09-04T17:46:00,delivered,DTDC,DT00011078,682030,Cold Brew 6-pack x3,1620,synthetic
+DB11079,,TEST-CUST-0079,Aarav M,2026-12-08T17:28:00,packed,,,400050,Brew Starter Kit x2,1798,synthetic
+DB11080,,TEST-CUST-0009,Vivaan B,2026-09-14T15:16:00,delivered,DTDC,DT00011080,700091,Cold Brew 2-pack x1,220,synthetic
+DB11081,,TEST-CUST-0036,Kabir N,2026-10-13T13:14:00,shipped,Delhivery,DE00011081,110017,Brew Starter Kit x1,899,synthetic
+DB11082,,TEST-CUST-0061,Diya S,2026-08-13T16:54:00,packed,,,560034,Beans 250g x3,1197,synthetic
+DB11083,,TEST-CUST-0010,Vivaan B,2026-09-10T12:12:00,shipped,India Post,IN00011083,400050,Cold Brew 6-pack x1,540,synthetic
+DB11084,,TEST-CUST-0077,Myra G,2026-11-10T17:18:00,packed,,,302017,Brew Starter Kit x1,899,synthetic
+DB11085,,TEST-CUST-0045,Sara J,2026-09-28T13:48:00,delivered,India Post,IN00011085,560034,Instant Coffee x1,249,synthetic
+DB11086,,TEST-CUST-0039,Ishaan D,2026-10-13T10:14:00,packed,,,560034,Brew Starter Kit x2,1798,synthetic
+DB11087,,TEST-CUST-0074,Sara J,2026-11-28T17:17:00,shipped,Delhivery,DE00011087,302017,Cold Brew 6-pack x1,540,synthetic
+DB11088,,TEST-CUST-0024,Aditi W,2026-08-27T10:20:00,shipped,DTDC,DT00011088,400050,Cold Brew 2-pack x2,440,synthetic
+DB11089,,TEST-CUST-0079,Aarav M,2026-10-05T15:25:00,returned,DTDC,DT00011089,400050,Instant Coffee x3,747,synthetic
+DB11090,,TEST-CUST-0010,Vivaan B,2026-10-21T12:47:00,packed,,,400050,Instant Coffee x1,249,synthetic
+DB11091,,TEST-CUST-0017,Tara C,2026-11-21T12:48:00,shipped,DTDC,DT00011091,302017,Instant Coffee x2,498,synthetic
+DB11092,,TEST-CUST-0062,Aditi W,2026-10-11T10:36:00,packed,,,201301,Cold Brew 2-pack x2,440,synthetic
+DB11093,,TEST-CUST-0062,Aditi W,2026-08-08T17:36:00,delivered,BlueDart,BL00011093,201301,Cold Brew 2-pack x2,440,synthetic
+DB11094,,TEST-CUST-0065,Aarav M,2026-08-11T17:54:00,packed,,,700091,Cold Brew 6-pack x1,540,synthetic
+DB11095,,TEST-CUST-0037,Sara J,2026-08-28T13:20:00,packed,,,700091,Cold Brew 6-pack x2,1080,synthetic
+DB11096,,TEST-CUST-0073,Sara J,2026-08-12T13:52:00,packed,,,600042,Brew Starter Kit x2,1798,synthetic
+DB11097,,TEST-CUST-0024,Aditi W,2026-09-06T13:40:00,delivered,DTDC,DT00011097,400050,Brew Starter Kit x3,2697,synthetic
+DB11098,,TEST-CUST-0063,Tara C,2026-11-19T13:43:00,shipped,Delhivery,DE00011098,411001,Cold Brew 6-pack x2,1080,synthetic
+DB11099,,TEST-CUST-0031,Sara J,2026-09-25T12:37:00,delivered,DTDC,DT00011099,500081,Instant Coffee x1,249,synthetic
+DB11100,,TEST-CUST-0053,Sara J,2026-08-11T18:01:00,shipped,Delhivery,DE00011100,201301,Brew Starter Kit x2,1798,synthetic
+DB11101,,TEST-CUST-0019,Reyansh L,2026-11-28T10:21:00,delivered,DTDC,DT00011101,600042,Cold Brew 6-pack x2,1080,synthetic
+DB11102,,TEST-CUST-0041,Kabir N,2026-08-27T16:31:00,delivered,BlueDart,BL00011102,700091,Cold Brew 2-pack x3,660,synthetic
+DB11103,,TEST-CUST-0057,Myra G,2026-09-28T14:49:00,delivered,BlueDart,BL00011103,110017,Cold Brew 2-pack x3,660,synthetic
+DB11104,,TEST-CUST-0049,Sara J,2026-09-06T16:26:00,shipped,India Post,IN00011104,600042,Brew Starter Kit x2,1798,synthetic
+DB11105,,TEST-CUST-0056,Tara C,2026-11-18T18:28:00,shipped,BlueDart,BL00011105,400050,Beans 250g x1,399,synthetic
+DB11106,,TEST-CUST-0008,Ishaan D,2026-10-07T15:17:00,returned,DTDC,DT00011106,201301,Cold Brew 2-pack x1,220,synthetic
+DB11107,,TEST-CUST-0027,Myra G,2026-10-14T16:37:00,packed,,,411001,Cold Brew 2-pack x2,440,synthetic
+DB11108,,TEST-CUST-0002,Aditi W,2026-11-09T17:23:00,packed,,,110017,Instant Coffee x2,498,synthetic
+DB11109,,TEST-CUST-0032,Ishaan D,2026-12-03T13:55:00,delivered,Delhivery,DE00011109,400050,Cold Brew 2-pack x3,660,synthetic
+DB11110,,TEST-CUST-0012,Myra G,2026-11-29T12:06:00,shipped,DTDC,DT00011110,560034,Brew Starter Kit x1,899,synthetic
+DB11111,,TEST-CUST-0012,Myra G,2026-11-24T13:33:00,shipped,Delhivery,DE00011111,560034,Brew Starter Kit x1,899,synthetic
+DB11112,,TEST-CUST-0050,Aarav M,2026-11-18T12:06:00,packed,,,600042,Cold Brew 2-pack x2,440,synthetic
+DB11113,,TEST-CUST-0031,Sara J,2026-10-08T17:43:00,packed,,,500081,Cold Brew 2-pack x3,660,synthetic
+DB11114,,TEST-CUST-0064,Reyansh L,2026-10-16T13:48:00,shipped,BlueDart,BL00011114,600042,Beans 250g x1,399,synthetic
+DB11115,,TEST-CUST-0012,Myra G,2026-08-28T18:49:00,packed,,,560034,Beans 250g x2,798,synthetic
+DB11116,,TEST-CUST-0001,Aditi W,2026-09-22T14:54:00,delivered,BlueDart,BL00011116,600042,Instant Coffee x2,498,synthetic
+DB11117,,TEST-CUST-0039,Ishaan D,2026-09-01T09:24:00,shipped,BlueDart,BL00011117,560034,Brew Starter Kit x1,899,synthetic
+DB11118,,TEST-CUST-0065,Aarav M,2026-08-21T09:51:00,delivered,India Post,IN00011118,700091,Cold Brew 6-pack x3,1620,synthetic
+DB11119,,TEST-CUST-0045,Sara J,2026-12-13T09:09:00,returned,Delhivery,DE00011119,560034,Cold Brew 2-pack x1,220,synthetic
+DB11120,,TEST-CUST-0041,Kabir N,2026-11-02T11:42:00,shipped,India Post,IN00011120,700091,Beans 250g x3,1197,synthetic
+DB11121,,TEST-CUST-0046,Anaya P,2026-10-04T14:05:00,shipped,Delhivery,DE00011121,400050,Beans 250g x3,1197,synthetic
+DB11122,,TEST-CUST-0060,Myra G,2026-10-09T12:20:00,delivered,India Post,IN00011122,110017,Beans 250g x1,399,synthetic
+DB11123,,TEST-CUST-0012,Myra G,2026-08-12T11:22:00,packed,,,560034,Cold Brew 2-pack x3,660,synthetic
+DB11124,,TEST-CUST-0080,Myra G,2026-09-30T12:37:00,packed,,,700091,Cold Brew 6-pack x3,1620,synthetic
+DB11125,,TEST-CUST-0061,Diya S,2026-11-03T14:43:00,shipped,DTDC,DT00011125,560034,Instant Coffee x2,498,synthetic
+DB11126,,TEST-CUST-0048,Ishaan D,2026-09-25T09:43:00,delivered,India Post,IN00011126,560034,Brew Starter Kit x1,899,synthetic
+DB11127,,TEST-CUST-0038,Tara C,2026-11-11T18:43:00,delivered,India Post,IN00011127,411001,Beans 250g x1,399,synthetic
+DB11128,,TEST-CUST-0077,Myra G,2026-12-08T13:13:00,delivered,BlueDart,BL00011128,302017,Cold Brew 6-pack x3,1620,synthetic
+DB11129,,TEST-CUST-0049,Sara J,2026-08-18T14:34:00,delivered,DTDC,DT00011129,600042,Cold Brew 2-pack x2,440,synthetic
+DB11130,,TEST-CUST-0018,Kabir N,2026-10-02T13:11:00,delivered,DTDC,DT00011130,302017,Instant Coffee x2,498,synthetic
+DB11131,,TEST-CUST-0010,Vivaan B,2026-11-23T09:02:00,returned,India Post,IN00011131,400050,Beans 250g x1,399,synthetic
+DB11132,,TEST-CUST-0041,Kabir N,2026-11-12T18:59:00,shipped,India Post,IN00011132,700091,Instant Coffee x3,747,synthetic
+DB11133,,TEST-CUST-0056,Tara C,2026-08-20T14:07:00,delivered,Delhivery,DE00011133,400050,Brew Starter Kit x1,899,synthetic
+DB11134,,TEST-CUST-0005,Anaya P,2026-08-31T13:56:00,delivered,Delhivery,DE00011134,110017,Cold Brew 2-pack x1,220,synthetic
+DB11135,,TEST-CUST-0011,Diya S,2026-11-28T09:26:00,packed,,,201301,Instant Coffee x2,498,synthetic
+DB11136,,TEST-CUST-0080,Myra G,2026-09-01T14:42:00,packed,,,700091,Cold Brew 2-pack x3,660,synthetic
+DB11137,,TEST-CUST-0016,Diya S,2026-09-06T18:23:00,packed,,,500081,Beans 250g x3,1197,synthetic
+DB11138,,TEST-CUST-0031,Sara J,2026-10-28T13:22:00,delivered,India Post,IN00011138,500081,Cold Brew 6-pack x3,1620,synthetic
+DB11139,,TEST-CUST-0009,Vivaan B,2026-08-25T12:14:00,packed,,,700091,Instant Coffee x3,747,synthetic
+DB11140,,TEST-CUST-0019,Reyansh L,2026-11-07T17:02:00,delivered,India Post,IN00011140,600042,Beans 250g x1,399,synthetic
+DB11141,,TEST-CUST-0010,Vivaan B,2026-09-29T12:33:00,delivered,BlueDart,BL00011141,400050,Cold Brew 2-pack x1,220,synthetic
+DB11142,,TEST-CUST-0062,Aditi W,2026-09-14T14:39:00,returned,India Post,IN00011142,201301,Cold Brew 6-pack x3,1620,synthetic
+DB11143,,TEST-CUST-0055,Tara C,2026-11-10T18:36:00,delivered,India Post,IN00011143,411001,Brew Starter Kit x3,2697,synthetic
+DB11144,,TEST-CUST-0043,Arjun V,2026-11-05T12:31:00,delivered,Delhivery,DE00011144,682030,Cold Brew 6-pack x3,1620,synthetic
+DB11145,,TEST-CUST-0025,Aditi W,2026-08-11T10:24:00,packed,,,682030,Brew Starter Kit x3,2697,synthetic
+DB11146,,TEST-CUST-0014,Vivaan B,2026-10-23T13:53:00,shipped,BlueDart,BL00011146,400050,Brew Starter Kit x3,2697,synthetic
+DB11147,,TEST-CUST-0040,Myra G,2026-10-04T12:59:00,shipped,India Post,IN00011147,400050,Cold Brew 6-pack x2,1080,synthetic
+DB11148,,TEST-CUST-0024,Aditi W,2026-08-18T13:53:00,delivered,BlueDart,BL00011148,400050,Instant Coffee x2,498,synthetic
+DB11149,,TEST-CUST-0001,Aditi W,2026-09-12T14:59:00,delivered,Delhivery,DE00011149,600042,Beans 250g x1,399,synthetic
+DB11150,,TEST-CUST-0018,Kabir N,2026-09-24T09:44:00,packed,,,302017,Brew Starter Kit x3,2697,synthetic
+DB11151,,TEST-CUST-0026,Aditi W,2026-12-05T10:36:00,delivered,Delhivery,DE00011151,411001,Brew Starter Kit x1,899,synthetic
+DB11152,,TEST-CUST-0052,Vivaan B,2026-10-18T13:05:00,delivered,Delhivery,DE00011152,201301,Cold Brew 6-pack x2,1080,synthetic
+DB11153,,TEST-CUST-0058,Vivaan B,2026-08-03T13:26:00,delivered,India Post,IN00011153,500081,Cold Brew 2-pack x3,660,synthetic
+DB11154,,TEST-CUST-0007,Myra G,2026-08-19T10:29:00,packed,,,302017,Cold Brew 6-pack x1,540,synthetic
+DB11155,,TEST-CUST-0023,Aditi W,2026-12-11T12:31:00,packed,,,700091,Cold Brew 2-pack x3,660,synthetic
+DB11156,,TEST-CUST-0064,Reyansh L,2026-08-08T13:03:00,delivered,BlueDart,BL00011156,600042,Brew Starter Kit x1,899,synthetic
+DB11157,,TEST-CUST-0017,Tara C,2026-08-04T09:43:00,packed,,,302017,Brew Starter Kit x3,2697,synthetic
+DB11158,,TEST-CUST-0056,Tara C,2026-11-22T18:49:00,delivered,BlueDart,BL00011158,400050,Cold Brew 6-pack x3,1620,synthetic
+DB11159,,TEST-CUST-0018,Kabir N,2026-11-16T12:03:00,packed,,,302017,Instant Coffee x2,498,synthetic
+DB11160,,TEST-CUST-0020,Vivaan B,2026-08-09T09:14:00,shipped,BlueDart,BL00011160,411001,Beans 250g x1,399,synthetic
+DB11161,,TEST-CUST-0066,Aarav M,2026-09-18T12:10:00,packed,,,302017,Cold Brew 2-pack x1,220,synthetic
+DB11162,,TEST-CUST-0038,Tara C,2026-09-30T14:29:00,shipped,DTDC,DT00011162,411001,Instant Coffee x1,249,synthetic
+DB11163,,TEST-CUST-0043,Arjun V,2026-08-06T18:22:00,shipped,BlueDart,BL00011163,682030,Instant Coffee x1,249,synthetic
+DB11164,,TEST-CUST-0044,Sara J,2026-10-19T13:01:00,shipped,DTDC,DT00011164,682030,Cold Brew 2-pack x1,220,synthetic
+DB11165,,TEST-CUST-0042,Ishaan D,2026-08-25T09:12:00,delivered,Delhivery,DE00011165,500081,Cold Brew 6-pack x2,1080,synthetic
+DB11166,,TEST-CUST-0079,Aarav M,2026-11-26T09:59:00,delivered,DTDC,DT00011166,400050,Beans 250g x3,1197,synthetic
+DB11167,,TEST-CUST-0026,Aditi W,2026-10-21T11:40:00,packed,,,411001,Brew Starter Kit x2,1798,synthetic
+DB11168,,TEST-CUST-0035,Reyansh L,2026-10-10T11:43:00,delivered,DTDC,DT00011168,500081,Instant Coffee x1,249,synthetic
+DB11169,,TEST-CUST-0026,Aditi W,2026-11-02T18:17:00,shipped,BlueDart,BL00011169,411001,Beans 250g x3,1197,synthetic
+DB11170,,TEST-CUST-0071,Vivaan B,2026-10-26T09:17:00,delivered,BlueDart,BL00011170,201301,Beans 250g x1,399,synthetic
+DB11171,,TEST-CUST-0042,Ishaan D,2026-09-19T15:46:00,shipped,BlueDart,BL00011171,500081,Cold Brew 2-pack x3,660,synthetic
+DB11172,,TEST-CUST-0053,Sara J,2026-09-18T09:45:00,shipped,Delhivery,DE00011172,201301,Beans 250g x1,399,synthetic
+DB11173,,TEST-CUST-0009,Vivaan B,2026-08-03T13:39:00,packed,,,700091,Cold Brew 6-pack x3,1620,synthetic
+DB11174,,TEST-CUST-0027,Myra G,2026-08-02T12:08:00,delivered,BlueDart,BL00011174,411001,Brew Starter Kit x2,1798,synthetic
+DB11175,,TEST-CUST-0026,Aditi W,2026-11-10T17:58:00,shipped,DTDC,DT00011175,411001,Cold Brew 6-pack x1,540,synthetic
+DB11176,,TEST-CUST-0034,Ishaan D,2026-09-24T12:25:00,packed,,,600042,Instant Coffee x1,249,synthetic
+DB11177,,TEST-CUST-0011,Diya S,2026-11-25T09:48:00,delivered,Delhivery,DE00011177,201301,Cold Brew 2-pack x2,440,synthetic
+DB11178,,TEST-CUST-0046,Anaya P,2026-08-09T13:09:00,delivered,India Post,IN00011178,400050,Instant Coffee x3,747,synthetic
+DB11179,,TEST-CUST-0021,Aditi W,2026-11-07T10:46:00,packed,,,201301,Instant Coffee x3,747,synthetic
+DB11180,,TEST-CUST-0028,Myra G,2026-11-13T09:26:00,returned,DTDC,DT00011180,411001,Cold Brew 2-pack x3,660,synthetic
+DB11181,,TEST-CUST-0053,Sara J,2026-10-17T11:03:00,delivered,Delhivery,DE00011181,201301,Brew Starter Kit x1,899,synthetic
+DB11182,,TEST-CUST-0080,Myra G,2026-11-22T16:28:00,shipped,DTDC,DT00011182,700091,Beans 250g x2,798,synthetic
+DB11183,,TEST-CUST-0077,Myra G,2026-09-20T15:30:00,packed,,,302017,Cold Brew 2-pack x3,660,synthetic
+DB11184,,TEST-CUST-0077,Myra G,2026-09-17T12:26:00,packed,,,302017,Cold Brew 6-pack x1,540,synthetic
+DB11185,,TEST-CUST-0021,Aditi W,2026-11-25T18:19:00,packed,,,201301,Instant Coffee x3,747,synthetic
+DB11186,,TEST-CUST-0018,Kabir N,2026-09-22T14:03:00,returned,BlueDart,BL00011186,302017,Cold Brew 6-pack x2,1080,synthetic
+DB11187,,TEST-CUST-0044,Sara J,2026-09-11T18:58:00,shipped,Delhivery,DE00011187,682030,Instant Coffee x1,249,synthetic
+DB11188,,TEST-CUST-0040,Myra G,2026-11-20T12:38:00,shipped,DTDC,DT00011188,400050,Beans 250g x2,798,synthetic
+DB11189,,TEST-CUST-0040,Myra G,2026-09-18T10:13:00,delivered,India Post,IN00011189,400050,Beans 250g x3,1197,synthetic
+DB11190,,TEST-CUST-0007,Myra G,2026-09-03T16:56:00,shipped,BlueDart,BL00011190,302017,Cold Brew 6-pack x3,1620,synthetic
+DB11191,,TEST-CUST-0027,Myra G,2026-08-27T17:40:00,delivered,India Post,IN00011191,411001,Cold Brew 2-pack x2,440,synthetic
+DB11192,,TEST-CUST-0029,Reyansh L,2026-09-16T09:04:00,shipped,India Post,IN00011192,302017,Cold Brew 2-pack x2,440,synthetic
+DB11193,,TEST-CUST-0057,Myra G,2026-12-09T18:15:00,shipped,BlueDart,BL00011193,110017,Instant Coffee x3,747,synthetic
+DB11194,,TEST-CUST-0058,Vivaan B,2026-09-17T12:03:00,shipped,BlueDart,BL00011194,500081,Beans 250g x3,1197,synthetic
+DB11195,,TEST-CUST-0026,Aditi W,2026-12-09T11:58:00,delivered,Delhivery,DE00011195,411001,Beans 250g x3,1197,synthetic
+DB11196,,TEST-CUST-0051,Ishaan D,2026-11-19T14:25:00,shipped,BlueDart,BL00011196,700091,Cold Brew 6-pack x3,1620,synthetic
+DB11197,,TEST-CUST-0073,Sara J,2026-09-24T17:49:00,packed,,,600042,Cold Brew 6-pack x2,1080,synthetic
+DB11198,,TEST-CUST-0035,Reyansh L,2026-11-28T09:56:00,delivered,BlueDart,BL00011198,500081,Brew Starter Kit x3,2697,synthetic
+DB11199,,TEST-CUST-0025,Aditi W,2026-09-13T17:44:00,packed,,,682030,Cold Brew 6-pack x2,1080,synthetic
+DB11200,,TEST-CUST-0023,Aditi W,2026-08-31T10:30:00,delivered,DTDC,DT00011200,700091,Instant Coffee x3,747,synthetic
+DB11201,,TEST-CUST-0045,Sara J,2026-09-10T14:42:00,delivered,BlueDart,BL00011201,560034,Beans 250g x2,798,synthetic
+DB11202,,TEST-CUST-0053,Sara J,2026-10-21T18:40:00,delivered,DTDC,DT00011202,201301,Beans 250g x2,798,synthetic
+DB11203,,TEST-CUST-0041,Kabir N,2026-11-04T17:47:00,shipped,Delhivery,DE00011203,700091,Brew Starter Kit x1,899,synthetic
+DB11204,,TEST-CUST-0059,Tara C,2026-11-30T17:16:00,delivered,Delhivery,DE00011204,201301,Beans 250g x3,1197,synthetic
+DB11205,,TEST-CUST-0048,Ishaan D,2026-09-18T11:32:00,shipped,BlueDart,BL00011205,560034,Cold Brew 2-pack x3,660,synthetic
+DB11206,,TEST-CUST-0075,Aarav M,2026-12-12T15:54:00,delivered,BlueDart,BL00011206,411001,Cold Brew 2-pack x2,440,synthetic
+DB11207,,TEST-CUST-0063,Tara C,2026-10-13T17:58:00,delivered,India Post,IN00011207,411001,Beans 250g x3,1197,synthetic
+DB11208,,TEST-CUST-0051,Ishaan D,2026-08-23T10:22:00,delivered,Delhivery,DE00011208,700091,Beans 250g x1,399,synthetic
+DB11209,,TEST-CUST-0061,Diya S,2026-08-27T15:56:00,delivered,India Post,IN00011209,560034,Cold Brew 6-pack x2,1080,synthetic
+DB11210,,TEST-CUST-0057,Myra G,2026-10-10T10:43:00,delivered,DTDC,DT00011210,110017,Cold Brew 2-pack x3,660,synthetic
+DB11211,,TEST-CUST-0067,Kabir N,2026-11-12T15:28:00,delivered,Delhivery,DE00011211,682030,Cold Brew 6-pack x3,1620,synthetic
+DB11212,,TEST-CUST-0013,Aditi W,2026-08-07T12:59:00,packed,,,682030,Cold Brew 6-pack x3,1620,synthetic
+DB11213,,TEST-CUST-0070,Reyansh L,2026-08-11T15:20:00,delivered,DTDC,DT00011213,600042,Instant Coffee x2,498,synthetic
+DB11214,,TEST-CUST-0074,Sara J,2026-08-05T11:23:00,delivered,BlueDart,BL00011214,302017,Instant Coffee x3,747,synthetic
+DB11215,,TEST-CUST-0050,Aarav M,2026-10-02T17:44:00,delivered,BlueDart,BL00011215,600042,Beans 250g x3,1197,synthetic
+DB11216,,TEST-CUST-0004,Arjun V,2026-11-10T09:46:00,delivered,Delhivery,DE00011216,500081,Beans 250g x1,399,synthetic
+DB11217,,TEST-CUST-0043,Arjun V,2026-08-22T18:13:00,packed,,,682030,Beans 250g x3,1197,synthetic
+DB11218,,TEST-CUST-0077,Myra G,2026-08-24T18:55:00,shipped,Delhivery,DE00011218,302017,Brew Starter Kit x1,899,synthetic
+DB11219,,TEST-CUST-0011,Diya S,2026-11-08T12:23:00,delivered,Delhivery,DE00011219,201301,Brew Starter Kit x3,2697,synthetic
+DB11220,,TEST-CUST-0073,Sara J,2026-11-14T11:16:00,packed,,,600042,Brew Starter Kit x2,1798,synthetic
+DB11221,,TEST-CUST-0034,Ishaan D,2026-11-04T17:29:00,delivered,BlueDart,BL00011221,600042,Brew Starter Kit x3,2697,synthetic
+DB11222,,TEST-CUST-0071,Vivaan B,2026-11-07T11:50:00,packed,,,201301,Instant Coffee x3,747,synthetic
+DB11223,,TEST-CUST-0076,Anaya P,2026-10-24T13:31:00,delivered,BlueDart,BL00011223,500081,Cold Brew 2-pack x3,660,synthetic
+DB11224,,TEST-CUST-0060,Myra G,2026-11-05T12:58:00,returned,Delhivery,DE00011224,110017,Cold Brew 6-pack x1,540,synthetic
+DB11225,,TEST-CUST-0005,Anaya P,2026-08-04T13:11:00,shipped,BlueDart,BL00011225,110017,Cold Brew 6-pack x3,1620,synthetic
+DB11226,,TEST-CUST-0066,Aarav M,2026-09-24T14:35:00,shipped,India Post,IN00011226,302017,Beans 250g x1,399,synthetic
+DB11227,,TEST-CUST-0022,Sara J,2026-11-17T10:42:00,delivered,DTDC,DT00011227,201301,Cold Brew 6-pack x2,1080,synthetic
+DB11228,,TEST-CUST-0067,Kabir N,2026-09-26T12:40:00,packed,,,682030,Instant Coffee x1,249,synthetic
+DB11229,,TEST-CUST-0013,Aditi W,2026-08-11T15:54:00,delivered,India Post,IN00011229,682030,Cold Brew 2-pack x1,220,synthetic
+DB11230,,TEST-CUST-0069,Sara J,2026-08-23T18:04:00,delivered,India Post,IN00011230,600042,Brew Starter Kit x1,899,synthetic

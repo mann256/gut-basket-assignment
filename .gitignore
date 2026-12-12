@@ -1,13 +1,34 @@
 .env
+.env.*
+!.env.example
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 *.db
 *.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*-journal
+*-wal
+*-shm
+*.tmp
+*.temp
+*.log
 .DS_Store
 .idea/
 .vscode/
+
+# Keep only redacted AI session logs in submissions
+/ai-logs/*.jsonl
+.test-tmp/
+
+# Local test temporary files
+.test-tmp/

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gut Basket · Support desk</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="Gut Basket Support home"><span class="brand-mark">G</span><span>gut basket <small>SUPPORT DESK</small></span></a><div class="local-tag"><i></i> LOCAL WORKSPACE</div></header>
+  <main class="layout">
+    <section class="welcome"><div><p class="eyebrow">CUSTOMER OPERATIONS</p><h1>Good morning, team.</h1><p class="subhead">Find an order, review customer history, and prepare a thoughtful reply.</p></div><div class="date-chip" id="today-label"></div></section>
+    <section class="search-card panel"><div class="section-title"><div><p class="eyebrow">LOOK UP A CUSTOMER</p><h2>Order search</h2></div><span class="shortcut">CUSTOMER ID · ORDER ID · AWB</span></div><form id="search-form"><label class="select-wrap"><span class="sr-only">Search by</span><select id="search-by"><option value="customer_id">Customer ID</option><option value="order_id">Order ID</option><option value="awb">AWB / tracking</option></select></label><label class="search-input"><span class="sr-only">Search query</span><span class="search-icon">⌕</span><input id="query" autocomplete="off" placeholder="e.g. TEST-CUST-0001 or an assignment seed ID" required></label><button type="submit">Search <span>→</span></button></form><div id="search-message" class="message" role="status"></div></section>
+    <section class="dashboard-grid"><div class="main-column"><section class="panel results-panel"><div class="section-title"><div><p class="eyebrow">CUSTOMER HISTORY</p><h2>Orders <span class="count" id="order-count">0</span></h2></div><span id="customer-label" class="customer-label">Search to view a customer</span></div><div id="orders" class="empty-state"><span class="empty-icon">⌕</span><strong>Your search starts here</strong><span>Look up a phone number, order ID, or AWB.</span></div></section><section class="panel tickets-panel"><div class="section-title"><div><p class="eyebrow">NEEDS A RESPONSE</p><h2>Open tickets <span class="count" id="ticket-count">—</span></h2></div><span class="draft-note">Replies are drafts · nothing is sent</span></div><div id="tickets" class="ticket-list"><div class="loading">Loading tickets…</div></div></section></div><aside class="side-column"><section class="panel alert-panel"><div class="section-title"><div><p class="eyebrow">KEEP AN EYE ON</p><h2>Alerts <span class="count alert-count" id="alert-count">—</span></h2></div><span class="pulse"></span></div><div id="alerts"><div class="loading">Checking alerts…</div></div></section><section class="help-card"><span class="help-icon">✳</span><h3>Keep it human.</h3><p>Suggested responses are starting points. Review and edit every draft before using it in your support channel.</p></section></aside></section>
+  </main><footer>GUT BASKET INTERNAL SUPPORT <span>·</span> SAMPLE DATA WORKSPACE</footer><script src="/static/app.js" defer></script>
+</body></html>

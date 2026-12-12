@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Ghar par cold brew banana hai, coffee aur paani ka ratio kya rakhoon aur kitni der steep karoon?",
+    "answer": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_s": 0.022989,
+    "error": {
+      "category": "socket_permission_error",
+      "error_type": "ConnectError",
+      "http_status_code": null,
+      "provider_status": null,
+      "provider_error_message": "[WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions",
+      "message": "[WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+    }
+  }
+]

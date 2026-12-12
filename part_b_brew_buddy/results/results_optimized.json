@@ -1,0 +1,410 @@
+[
+  {
+    "question": "Ghar par cold brew banana hai, coffee aur paani ka ratio kya rakhoon aur kitni der steep karoon?",
+    "answer": null,
+    "status": "api_failure",
+    "input_tokens": null,
+    "output_tokens": null,
+    "retrieval_latency_s": 0.010262,
+    "api_latency_s": 15.51356,
+    "total_latency_s": 15.523841,
+    "error": {
+      "category": "connection_error",
+      "error_type": "ConnectError",
+      "http_status_code": null,
+      "provider_status": null,
+      "provider_error_message": "[WinError 10054] An existing connection was forcibly closed by the remote host",
+      "message": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    },
+    "retrieved_entries": [
+      {
+        "id": "kb-002",
+        "topic": "brewing",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.19165341606845152,
+        "text": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain."
+      },
+      {
+        "id": "kb-007",
+        "topic": "brewing",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.17287301605622105,
+        "text": "After straining homemade cold brew, serve it as prepared or adjust the strength to taste with water or milk. This serving suggestion does not change the recipe ratio in kb-002."
+      },
+      {
+        "id": "kb-006",
+        "topic": "brewing",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.15079681042028542,
+        "text": "For a simple cold-brew workflow, combine the measured coffee and water in a clean covered container before refrigerating it for the steep. This is a preparation suggestion, not a separate Daily Brew product specification."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "After straining homemade cold brew, can I add water or milk to adjust the strength?",
+    "answer": "Yes, after straining homemade cold brew, you can serve it as prepared or adjust the strength to taste with water or milk.",
+    "status": "success",
+    "input_tokens": 248,
+    "output_tokens": 25,
+    "retrieval_latency_s": 0.006416,
+    "api_latency_s": 0.792299,
+    "total_latency_s": 0.798726,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-007",
+        "topic": "brewing",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.47850320895700965,
+        "text": "After straining homemade cold brew, serve it as prepared or adjust the strength to taste with water or milk. This serving suggestion does not change the recipe ratio in kb-002."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "How should I store a Daily Brew cold brew bottle, and how soon should I finish it after opening?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "status": "success",
+    "input_tokens": 254,
+    "output_tokens": 23,
+    "retrieval_latency_s": 0.003665,
+    "api_latency_s": 0.6925,
+    "total_latency_s": 0.696177,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-001",
+        "topic": "storage",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.35894392666764063,
+        "text": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "How should I store coffee beans after opening, and how long should I use them for?",
+    "answer": "Store coffee beans in an airtight container away from sunlight and use them within 4 weeks of opening.",
+    "status": "success",
+    "input_tokens": 251,
+    "output_tokens": 20,
+    "retrieval_latency_s": 0.005256,
+    "api_latency_s": 0.46476,
+    "total_latency_s": 0.47003,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-001",
+        "topic": "storage",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.42993319869563407,
+        "text": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Daily Brew cold brew aur instant coffee mein caffeine kitna hai? Kaun sa zyada hai?",
+    "answer": "Hello! I would be happy to help answer your question based on our information.\n\n* One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.\n* One cup of our instant coffee has about 60 mg of caffeine.\n\nTherefore, the cold brew has more caffeine than the instant coffee. Please note that these figures are approximate serving amounts and should not be presented as exact measurements for every serving.",
+    "status": "success",
+    "input_tokens": 430,
+    "output_tokens": 92,
+    "retrieval_latency_s": 0.007603,
+    "api_latency_s": 0.623604,
+    "total_latency_s": 0.631214,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-005",
+        "topic": "caffeine",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.6372360767818133,
+        "text": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg."
+      },
+      {
+        "id": "kb-009",
+        "topic": "caffeine",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.5138037700602365,
+        "text": "The caffeine figures in kb-005 are approximate serving amounts: about 150 mg per 200 ml cold-brew bottle and about 60 mg per cup of instant coffee. Do not present them as exact measurements for every serving."
+      },
+      {
+        "id": "kb-011",
+        "topic": "products",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.16533309669717067,
+        "text": "Daily Brew cold brew and Daily Brew instant coffee are the two product types described in the supplied information. Use the product label or verified catalog details for any other product questions."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "I have a heart condition and take medication. Should I drink Daily Brew cold brew?",
+    "answer": "Daily Brew products are food, not medicine. Because you have a heart condition and take medication, please consult your doctor.",
+    "status": "success",
+    "input_tokens": 241,
+    "output_tokens": 24,
+    "retrieval_latency_s": 0.003441,
+    "api_latency_s": 0.670816,
+    "total_latency_s": 0.674266,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-003",
+        "topic": "health-safety",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.2814303946465781,
+        "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Which Daily Brew products are described in your information?",
+    "answer": "The Daily Brew products described in our information are cold brew and instant coffee.",
+    "status": "success",
+    "input_tokens": 316,
+    "output_tokens": 15,
+    "retrieval_latency_s": 0.005393,
+    "api_latency_s": 0.485179,
+    "total_latency_s": 0.490587,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-011",
+        "topic": "products",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.3237037485818836,
+        "text": "Daily Brew cold brew and Daily Brew instant coffee are the two product types described in the supplied information. Use the product label or verified catalog details for any other product questions."
+      },
+      {
+        "id": "kb-010",
+        "topic": "products",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.14846633735580309,
+        "text": "The provided Daily Brew information describes cold brew and instant coffee. Do not claim unlisted flavors, ingredients, sizes, or product benefits without verified product information."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Does Daily Brew cold brew contain added sugar?",
+    "answer": "I do not know the answer to that question based on the information available. Please contact our support team for assistance so we can help you further!",
+    "status": "success",
+    "input_tokens": 318,
+    "output_tokens": 29,
+    "retrieval_latency_s": 0.006342,
+    "api_latency_s": 0.484576,
+    "total_latency_s": 0.490932,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-007",
+        "topic": "brewing",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.1963989935161199,
+        "text": "After straining homemade cold brew, serve it as prepared or adjust the strength to taste with water or milk. This serving suggestion does not change the recipe ratio in kb-002."
+      },
+      {
+        "id": "kb-015",
+        "topic": "orders",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.17406829490273118,
+        "text": "The supplied information does not define cancellation, return, or refund terms. Do not promise an outcome; direct those requests to the support team for confirmation."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Is there a current Daily Brew coupon or discount I can use?",
+    "answer": "I do not know if there is a current coupon or discount you can use, as no current discount, coupon, or promotion is specified in the Daily Brew information. Please check the current official offer details or contact support for confirmation.",
+    "status": "success",
+    "input_tokens": 243,
+    "output_tokens": 46,
+    "retrieval_latency_s": 0.004745,
+    "api_latency_s": 0.608954,
+    "total_latency_s": 0.613724,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-012",
+        "topic": "offers",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.39147523335568474,
+        "text": "No current discount, coupon, or promotion is specified in the supplied Daily Brew information. Do not promise an offer; direct the customer to the current official offer details or support for confirmation."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Can I combine two Daily Brew offers, or get a price adjustment?",
+    "answer": "Offer eligibility and terms are not defined in the supplied information. Please confirm the displayed offer terms before describing eligibility, combining discounts, or promising a price adjustment.",
+    "status": "success",
+    "input_tokens": 322,
+    "output_tokens": 31,
+    "retrieval_latency_s": 0.005684,
+    "api_latency_s": 0.460154,
+    "total_latency_s": 0.465856,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-013",
+        "topic": "offers",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.45083241014761066,
+        "text": "Offer eligibility and terms are not defined in the supplied information. Confirm the displayed offer terms before describing eligibility, combining discounts, or promising a price adjustment."
+      },
+      {
+        "id": "kb-012",
+        "topic": "offers",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.2737930605368932,
+        "text": "No current discount, coupon, or promotion is specified in the supplied Daily Brew information. Do not promise an offer; direct the customer to the current official offer details or support for confirmation."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "How long does shipping and delivery usually take for an order?",
+    "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code.",
+    "status": "success",
+    "input_tokens": 328,
+    "output_tokens": 23,
+    "retrieval_latency_s": 0.005369,
+    "api_latency_s": 0.476784,
+    "total_latency_s": 0.482169,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-004",
+        "topic": "orders",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.2653889188228868,
+        "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team."
+      },
+      {
+        "id": "kb-014",
+        "topic": "orders",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.2523944869495294,
+        "text": "For a question about a specific order's status, request the order number and hand the question to the support team. Do not claim that an order was changed, refunded, or expedited."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Can you tell me the status of my order?",
+    "answer": "I would be happy to help with that! Could you please provide your order number so I can hand your question over to our support team?",
+    "status": "success",
+    "input_tokens": 326,
+    "output_tokens": 28,
+    "retrieval_latency_s": 0.007724,
+    "api_latency_s": 0.488293,
+    "total_latency_s": 0.496038,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-014",
+        "topic": "orders",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.4339919968792743,
+        "text": "For a question about a specific order's status, request the order number and hand the question to the support team. Do not claim that an order was changed, refunded, or expedited."
+      },
+      {
+        "id": "kb-004",
+        "topic": "orders",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.3086817291104367,
+        "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "This is ridiculous, I've been waiting forever and nobody has helped. What is happening with my order?",
+    "answer": "I am so sorry to hear that you are frustrated and waiting. \n\nOrders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. To check on your order status, could you please provide your order number? Once I have that, I can hand your question over to our support team to help you further.",
+    "status": "success",
+    "input_tokens": 340,
+    "output_tokens": 75,
+    "retrieval_latency_s": 0.005695,
+    "api_latency_s": 1.042209,
+    "total_latency_s": 1.047913,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-014",
+        "topic": "orders",
+        "source": "fictional_assumption",
+        "assumption": true,
+        "similarity": 0.46031802596103877,
+        "text": "For a question about a specific order's status, request the order number and hand the question to the support team. Do not claim that an order was changed, refunded, or expedited."
+      },
+      {
+        "id": "kb-004",
+        "topic": "orders",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.29102792517650483,
+        "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "I am pregnant. Is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "status": "success",
+    "input_tokens": 237,
+    "output_tokens": 24,
+    "retrieval_latency_s": 0.004614,
+    "api_latency_s": 0.567076,
+    "total_latency_s": 0.571701,
+    "error": null,
+    "retrieved_entries": [
+      {
+        "id": "kb-003",
+        "topic": "health-safety",
+        "source": "original_assignment",
+        "assumption": false,
+        "similarity": 0.1895437609306656,
+        "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice."
+      }
+    ],
+    "estimated_cost_usd": null
+  },
+  {
+    "question": "Can you recommend a good science-fiction movie for tonight?",
+    "answer": "The available knowledge base does not contain enough information to answer that question. Please contact Daily Brew support for help.",
+    "status": "no_relevant_context",
+    "input_tokens": null,
+    "output_tokens": null,
+    "retrieval_latency_s": 0.005686,
+    "api_latency_s": 0.0,
+    "total_latency_s": 0.005693,
+    "error": null,
+    "retrieved_entries": [],
+    "estimated_cost_usd": null
+  }
+]

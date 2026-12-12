@@ -1,0 +1,97 @@
+ticket_id,customer_phone,customer_id,created_at,channel,message,status,record_source
+T501,9876500011,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open,assignment_seed
+T502,9876500033,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open,assignment_seed
+T503,,TEST-CUST-0001,2026-12-03T00:00:00,email,I need help with my delivery,open,synthetic
+T504,,TEST-CUST-0001,2026-12-04T00:00:00,phone,Can you check my recent order?,open,synthetic
+T505,,TEST-CUST-0002,2026-12-05T00:00:00,phone,Can you check my recent order?,open,synthetic
+T506,,TEST-CUST-0002,2026-12-06T00:00:00,whatsapp,Can you check my recent order?,open,synthetic
+T601,,TEST-CUST-0011,2026-09-02T00:00:00,whatsapp,Can you check my recent order?,open,synthetic
+T602,,TEST-CUST-0071,2026-09-03T00:00:00,phone,The package arrived safely,open,synthetic
+T603,,TEST-CUST-0071,2026-09-04T00:00:00,phone,Please share an update on my order,closed,synthetic
+T604,,TEST-CUST-0033,2026-09-05T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T605,,TEST-CUST-0025,2026-09-06T00:00:00,phone,I need help with my delivery,open,synthetic
+T606,,TEST-CUST-0013,2026-09-07T00:00:00,phone,"Thanks, this is resolved",closed,synthetic
+T607,,TEST-CUST-0062,2026-09-08T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T608,,TEST-CUST-0060,2026-09-09T00:00:00,email,I need help with my delivery,open,synthetic
+T609,,TEST-CUST-0067,2026-09-10T00:00:00,phone,"Thanks, this is resolved",closed,synthetic
+T610,,TEST-CUST-0043,2026-09-11T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T611,,TEST-CUST-0075,2026-09-12T00:00:00,phone,The package arrived safely,open,synthetic
+T612,,TEST-CUST-0043,2026-09-13T00:00:00,phone,I need help with my delivery,closed,synthetic
+T613,,TEST-CUST-0002,2026-09-14T00:00:00,phone,I need help with my delivery,open,synthetic
+T614,,TEST-CUST-0067,2026-09-15T00:00:00,email,Can you check my recent order?,open,synthetic
+T615,,TEST-CUST-0009,2026-09-16T00:00:00,whatsapp,The package arrived safely,closed,synthetic
+T616,,TEST-CUST-0010,2026-09-17T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T617,,TEST-CUST-0065,2026-09-18T00:00:00,email,Please share an update on my order,open,synthetic
+T618,,TEST-CUST-0057,2026-09-19T00:00:00,whatsapp,Please share an update on my order,closed,synthetic
+T619,,TEST-CUST-0073,2026-09-20T00:00:00,email,The package arrived safely,open,synthetic
+T620,,TEST-CUST-0011,2026-09-21T00:00:00,whatsapp,I need help with my delivery,open,synthetic
+T621,,TEST-CUST-0003,2026-09-22T00:00:00,whatsapp,The package arrived safely,closed,synthetic
+T622,,TEST-CUST-0031,2026-09-23T00:00:00,phone,I need help with my delivery,open,synthetic
+T623,,TEST-CUST-0007,2026-09-24T00:00:00,email,I need help with my delivery,open,synthetic
+T624,,TEST-CUST-0037,2026-09-25T00:00:00,phone,I need help with my delivery,closed,synthetic
+T625,,TEST-CUST-0023,2026-09-26T00:00:00,email,I need help with my delivery,open,synthetic
+T626,,TEST-CUST-0050,2026-09-27T00:00:00,phone,"Thanks, this is resolved",open,synthetic
+T627,,TEST-CUST-0002,2026-09-28T00:00:00,email,Can you check my recent order?,closed,synthetic
+T628,,TEST-CUST-0025,2026-09-29T00:00:00,whatsapp,Can you check my recent order?,open,synthetic
+T629,,TEST-CUST-0026,2026-09-30T00:00:00,phone,Please share an update on my order,open,synthetic
+T630,,TEST-CUST-0004,2026-10-01T00:00:00,email,Please share an update on my order,closed,synthetic
+T631,,TEST-CUST-0023,2026-10-02T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T632,,TEST-CUST-0055,2026-10-03T00:00:00,email,The package arrived safely,open,synthetic
+T633,,TEST-CUST-0037,2026-10-04T00:00:00,email,"Thanks, this is resolved",closed,synthetic
+T634,,TEST-CUST-0039,2026-10-05T00:00:00,phone,The package arrived safely,open,synthetic
+T635,,TEST-CUST-0044,2026-10-06T00:00:00,email,Please share an update on my order,open,synthetic
+T636,,TEST-CUST-0078,2026-10-07T00:00:00,email,I need help with my delivery,closed,synthetic
+T637,,TEST-CUST-0055,2026-10-08T00:00:00,whatsapp,Can you check my recent order?,open,synthetic
+T638,,TEST-CUST-0080,2026-10-09T00:00:00,phone,Can you check my recent order?,open,synthetic
+T639,,TEST-CUST-0070,2026-10-10T00:00:00,whatsapp,Can you check my recent order?,closed,synthetic
+T640,,TEST-CUST-0069,2026-10-11T00:00:00,phone,Can you check my recent order?,open,synthetic
+T641,,TEST-CUST-0038,2026-10-12T00:00:00,email,Please share an update on my order,open,synthetic
+T642,,TEST-CUST-0025,2026-10-13T00:00:00,phone,The package arrived safely,closed,synthetic
+T643,,TEST-CUST-0063,2026-10-14T00:00:00,email,I need help with my delivery,open,synthetic
+T644,,TEST-CUST-0063,2026-10-15T00:00:00,phone,The package arrived safely,open,synthetic
+T645,,TEST-CUST-0069,2026-10-16T00:00:00,whatsapp,I need help with my delivery,closed,synthetic
+T646,,TEST-CUST-0066,2026-10-17T00:00:00,email,Can you check my recent order?,open,synthetic
+T647,,TEST-CUST-0077,2026-10-18T00:00:00,whatsapp,The package arrived safely,open,synthetic
+T648,,TEST-CUST-0015,2026-10-19T00:00:00,phone,Can you check my recent order?,closed,synthetic
+T649,,TEST-CUST-0038,2026-10-20T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T650,,TEST-CUST-0078,2026-10-21T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T651,,TEST-CUST-0046,2026-10-22T00:00:00,email,"Thanks, this is resolved",closed,synthetic
+T652,,TEST-CUST-0036,2026-10-23T00:00:00,whatsapp,I need help with my delivery,open,synthetic
+T653,,TEST-CUST-0078,2026-10-24T00:00:00,whatsapp,Can you check my recent order?,open,synthetic
+T654,,TEST-CUST-0066,2026-10-25T00:00:00,email,The package arrived safely,closed,synthetic
+T655,,TEST-CUST-0006,2026-10-26T00:00:00,phone,The package arrived safely,open,synthetic
+T656,,TEST-CUST-0077,2026-10-27T00:00:00,phone,Please share an update on my order,open,synthetic
+T657,,TEST-CUST-0016,2026-10-28T00:00:00,whatsapp,I need help with my delivery,closed,synthetic
+T658,,TEST-CUST-0017,2026-10-29T00:00:00,email,Please share an update on my order,open,synthetic
+T659,,TEST-CUST-0071,2026-10-30T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T660,,TEST-CUST-0052,2026-10-31T00:00:00,phone,The package arrived safely,closed,synthetic
+T661,,TEST-CUST-0035,2026-11-01T00:00:00,email,Please share an update on my order,open,synthetic
+T662,,TEST-CUST-0076,2026-11-02T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T663,,TEST-CUST-0077,2026-11-03T00:00:00,phone,Can you check my recent order?,closed,synthetic
+T664,,TEST-CUST-0071,2026-11-04T00:00:00,phone,"Thanks, this is resolved",open,synthetic
+T665,,TEST-CUST-0054,2026-11-05T00:00:00,whatsapp,I need help with my delivery,open,synthetic
+T666,,TEST-CUST-0042,2026-11-06T00:00:00,phone,Please share an update on my order,closed,synthetic
+T667,,TEST-CUST-0043,2026-11-07T00:00:00,whatsapp,The package arrived safely,open,synthetic
+T668,,TEST-CUST-0008,2026-11-08T00:00:00,email,I need help with my delivery,open,synthetic
+T669,,TEST-CUST-0076,2026-11-09T00:00:00,whatsapp,The package arrived safely,closed,synthetic
+T670,,TEST-CUST-0045,2026-11-10T00:00:00,whatsapp,The package arrived safely,open,synthetic
+T671,,TEST-CUST-0058,2026-11-11T00:00:00,email,Can you check my recent order?,open,synthetic
+T672,,TEST-CUST-0075,2026-11-12T00:00:00,email,I need help with my delivery,closed,synthetic
+T673,,TEST-CUST-0023,2026-11-13T00:00:00,email,Please share an update on my order,open,synthetic
+T674,,TEST-CUST-0006,2026-11-14T00:00:00,whatsapp,The package arrived safely,open,synthetic
+T675,,TEST-CUST-0037,2026-11-15T00:00:00,whatsapp,I need help with my delivery,closed,synthetic
+T676,,TEST-CUST-0075,2026-11-16T00:00:00,email,The package arrived safely,open,synthetic
+T677,,TEST-CUST-0049,2026-11-17T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T678,,TEST-CUST-0074,2026-11-18T00:00:00,email,Can you check my recent order?,closed,synthetic
+T679,,TEST-CUST-0032,2026-11-19T00:00:00,email,Please share an update on my order,open,synthetic
+T680,,TEST-CUST-0076,2026-11-20T00:00:00,phone,The package arrived safely,open,synthetic
+T681,,TEST-CUST-0054,2026-11-21T00:00:00,whatsapp,The package arrived safely,closed,synthetic
+T682,,TEST-CUST-0062,2026-11-22T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T683,,TEST-CUST-0077,2026-11-23T00:00:00,whatsapp,"Thanks, this is resolved",open,synthetic
+T684,,TEST-CUST-0029,2026-11-24T00:00:00,phone,Please share an update on my order,closed,synthetic
+T685,,TEST-CUST-0055,2026-11-25T00:00:00,whatsapp,I need help with my delivery,open,synthetic
+T686,,TEST-CUST-0004,2026-11-26T00:00:00,phone,The package arrived safely,open,synthetic
+T687,,TEST-CUST-0012,2026-11-27T00:00:00,email,"Thanks, this is resolved",closed,synthetic
+T688,,TEST-CUST-0027,2026-11-28T00:00:00,whatsapp,Please share an update on my order,open,synthetic
+T689,,TEST-CUST-0012,2026-11-29T00:00:00,phone,Can you check my recent order?,open,synthetic
+T690,,TEST-CUST-0012,2026-11-30T00:00:00,phone,Can you check my recent order?,closed,synthetic

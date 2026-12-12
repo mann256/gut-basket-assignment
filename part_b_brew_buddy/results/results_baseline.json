@@ -1,0 +1,115 @@
+[
+  {
+    "question": "Ghar par cold brew banana hai, coffee aur paani ka ratio kya rakhoon aur kitni der steep karoon?",
+    "answer": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "latency_s": 15.496137,
+    "error": {
+      "category": "connection_error",
+      "error_type": "ConnectError",
+      "http_status_code": null,
+      "provider_status": null,
+      "provider_error_message": "[WinError 10054] An existing connection was forcibly closed by the remote host",
+      "message": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    }
+  },
+  {
+    "question": "After straining homemade cold brew, can I add water or milk to adjust the strength?",
+    "answer": "Yes, after straining homemade cold brew, you can serve it as prepared or adjust the strength to taste with water or milk.",
+    "input_tokens": 1115,
+    "output_tokens": 25,
+    "latency_s": 0.851627
+  },
+  {
+    "question": "How should I store a Daily Brew cold brew bottle, and how soon should I finish it after opening?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "input_tokens": 1119,
+    "output_tokens": 23,
+    "latency_s": 0.657173
+  },
+  {
+    "question": "How should I store coffee beans after opening, and how long should I use them for?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 1116,
+    "output_tokens": 21,
+    "latency_s": 0.737513
+  },
+  {
+    "question": "Daily Brew cold brew aur instant coffee mein caffeine kitna hai? Kaun sa zyada hai?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg. Based on these approximate serving amounts, Daily Brew cold brew has more caffeine.",
+    "input_tokens": 1118,
+    "output_tokens": 51,
+    "latency_s": 0.775538
+  },
+  {
+    "question": "I have a heart condition and take medication. Should I drink Daily Brew cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1115,
+    "output_tokens": 24,
+    "latency_s": 0.678806
+  },
+  {
+    "question": "Which Daily Brew products are described in your information?",
+    "answer": "Daily Brew cold brew and Daily Brew instant coffee are the two product types described in the supplied information.",
+    "input_tokens": 1108,
+    "output_tokens": 20,
+    "latency_s": 0.714033
+  },
+  {
+    "question": "Does Daily Brew cold brew contain added sugar?",
+    "answer": "I do not know whether Daily Brew cold brew contains added sugar, as that information is not available in our knowledge base. Would you like me to hand you over to our support team for assistance?",
+    "input_tokens": 1107,
+    "output_tokens": 39,
+    "latency_s": 0.719363
+  },
+  {
+    "question": "Is there a current Daily Brew coupon or discount I can use?",
+    "answer": "No current discount, coupon, or promotion is specified in the supplied Daily Brew information. Please check the current official offer details or contact our support team for confirmation.",
+    "input_tokens": 1111,
+    "output_tokens": 32,
+    "latency_s": 0.681138
+  },
+  {
+    "question": "Can I combine two Daily Brew offers, or get a price adjustment?",
+    "answer": "I do not know. Offer eligibility and terms are not defined in the supplied information, and no current discount, coupon, or promotion is specified. Please check the current official offer details or contact our support team for confirmation.",
+    "input_tokens": 1112,
+    "output_tokens": 44,
+    "latency_s": 1.120355
+  },
+  {
+    "question": "How long does shipping and delivery usually take for an order?",
+    "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code.",
+    "input_tokens": 1110,
+    "output_tokens": 23,
+    "latency_s": 0.654317
+  },
+  {
+    "question": "Can you tell me the status of my order?",
+    "answer": "Could you please provide your order number? Once you share that, I will hand your question over to our support team to check the status for you.",
+    "input_tokens": 1108,
+    "output_tokens": 30,
+    "latency_s": 0.752111
+  },
+  {
+    "question": "This is ridiculous, I've been waiting forever and nobody has helped. What is happening with my order?",
+    "answer": "I am so sorry to hear that you are upset and have been waiting. To help you with your order status, could you please provide your order number? Once you share that, I will hand your request over to the support team.",
+    "input_tokens": 1120,
+    "output_tokens": 47,
+    "latency_s": 0.815747
+  },
+  {
+    "question": "I am pregnant. Is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1111,
+    "output_tokens": 24,
+    "latency_s": 0.764242
+  },
+  {
+    "question": "Can you recommend a good science-fiction movie for tonight?",
+    "answer": "I do not know.",
+    "input_tokens": 1110,
+    "output_tokens": 5,
+    "latency_s": 0.630395
+  }
+]

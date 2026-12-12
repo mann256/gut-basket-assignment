@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "Reply with exactly: GEMINI_DIAGNOSTIC_OK",
+  "response_text": "GEMINI_DIAGNOSTIC_OK",
+  "input_tokens": 14,
+  "output_tokens": 9,
+  "latency_s": 1.000294,
+  "error": null,
+  "warning": null
+}
